@@ -5,7 +5,7 @@ Each CSV holds three decks side by side; deck names come from the "English x.y" 
 Writes data/cards.json, friend-di-frase.html (claude.ai) and index.html (GitHub Pages).
 Tags are one letter per card, in deck order. Add letters when you add cards.
 """
-import csv, json, sys, os
+import csv, json, sys, os, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -61,6 +61,8 @@ def main(paths):
                 ex = (fx["ex"] or "") if "ex" in fx else ex
                 log.append((name, n, old, {"en": en, "it": it, "ex": ex}, fx.get("why", "")))
             c = {"n": n, "en": en, "it": it}
+            au = hashlib.sha1(it.encode("utf-8")).hexdigest()[:16] + ".mp3" if it else ""
+            if au and os.path.exists(os.path.join(ROOT, "audio", au)): c["au"] = "audio/" + au
             if ex: c["ex"] = ex
             if no: c["no"] = no
             cards.append(c)

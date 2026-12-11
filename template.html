@@ -186,6 +186,22 @@ h1 em { font-family: var(--f-it); font-weight: 400; font-size: 1.12em; color: va
 .extra p { margin: 0; font-family: var(--f-it); font-size: 1.05rem; line-height: 1.3; color: var(--ink); }
 .extra .label { font-size: .62rem; }
 .chk { margin: 0; font-size: .74rem; color: var(--tF); }
+.it-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.it-row .it { min-width: 0; }
+.play {
+  flex: none; width: 40px; height: 40px; margin: -4px -6px -4px 0; border-radius: 50%;
+  display: grid; place-items: center; color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface)); border: 1px solid var(--back-line);
+  transition: transform .15s, background .2s;
+}
+.play:active { transform: scale(.92); }
+.play svg { width: 20px; height: 20px; }
+.play.playing { background: var(--accent); color: var(--surface); }
+.play.playing .w1 { animation: wave 1s infinite; }
+.play.playing .w2 { animation: wave 1s .2s infinite; }
+@keyframes wave { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.compact .play { width: 32px; height: 32px; margin: -3px -4px -3px 0; }
+.compact .play svg { width: 17px; height: 17px; }
 
 .empty { padding: 32px 0; text-align: center; color: var(--muted); }
 
@@ -274,7 +290,10 @@ function front(c) {
     <span class="tag" title="${TAGS[c.t]}"><i></i><span class="tl">${TAGS[c.t]}</span></span></div></div>`;
 }
 function back(c) {
-  const it = c.it ? `<p class="it" lang="it">${esc(c.it)}</p>` : `<p class="it missing">No Italian in the sheet yet</p>`;
+  const play = c.au ? `<button class="play" type="button" data-au="${c.au}" aria-label="Play the Italian">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.5h2.6L10.5 4v12l-3.9-3.5H4z" fill="currentColor"/><path class="w1" d="M13 7.2a4 4 0 0 1 0 5.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="w2" d="M15.2 5a7 7 0 0 1 0 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>` : "";
+  const it = c.it ? `<div class="it-row"><p class="it" lang="it">${esc(c.it)}</p>${play}</div>` : `<p class="it missing">No Italian in the sheet yet</p>`;
   const ex = c.ex ? `<div class="extra"><span class="label">${deck().exLabel || "E.g."}</span><p lang="it">${esc(c.ex)}</p></div>` : "";
   const no = c.no ? `<div class="extra"><span class="label">Note</span><p class="note">${esc(c.no)}</p></div>` : "";
   const chk = c.chk ? `<p class="chk">Check in sheet: ${esc(c.chk)}</p>` : "";
@@ -393,7 +412,24 @@ $("#flipAll").addEventListener("click", () => {
 let lastTap = { el: null, t: 0 }, down = null;
 const sections = $("#sections");
 sections.addEventListener("pointerdown", e => { down = { x: e.clientX, y: e.clientY }; });
+// Audio: one shared player; tapping the speaker plays (or stops) that card's Italian.
+const player = new Audio(); player.preload = "none";
+let playingBtn = null;
+const stopPlaying = () => { if (playingBtn) playingBtn.classList.remove("playing"); playingBtn = null; };
+player.addEventListener("ended", stopPlaying);
+player.addEventListener("pause", stopPlaying);
+player.addEventListener("error", stopPlaying);
+sections.addEventListener("click", e => {
+  const b = e.target.closest(".play"); if (!b) return;
+  e.stopPropagation();
+  if (playingBtn === b) { player.pause(); return; }
+  player.pause(); player.src = b.dataset.au; player.currentTime = 0;
+  playingBtn = b; b.classList.add("playing");
+  player.play().catch(stopPlaying);
+});
+
 sections.addEventListener("pointerup", e => {
+  if (e.target.closest(".play")) return;   // speaker taps never count toward a flip
   const el = e.target.closest(".card"); if (!el || !down) return;
   if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 10) { lastTap = { el: null, t: 0 }; return; }
   const now = performance.now();
