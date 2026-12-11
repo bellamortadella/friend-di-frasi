@@ -7,6 +7,7 @@
     "n": 1,
     "en": "I think _ will like it",
     "it": "Penso che gli piaccia il canguro",
+    "au": "audio/a726040866b92f51.mp3",
     "ex": "Penso che gli/le piaccia il canguro",
     "t": "O"
    },
@@ -14,18 +15,21 @@
     "n": 2,
     "en": "thank you for _",
     "it": "Grazie per essere venuti a prendermi",
+    "au": "audio/4eb3e1169b677cca.mp3",
     "t": "P"
    },
    {
     "n": 3,
     "en": "pass me _",
     "it": "Mi potresti passare",
+    "au": "audio/2de248b269431c7b.mp3",
     "t": "A"
    },
    {
     "n": 4,
     "en": "open for me_",
     "it": "Mi potrebbe aprire la porta della macchina?",
+    "au": "audio/ead632ee3b431e69.mp3",
     "ex": "Mi potrebbe aprire la porta della macchina? (Mi apri la porta?)",
     "t": "A"
    },
@@ -33,12 +37,14 @@
     "n": 5,
     "en": "tell me when _",
     "it": "Dimmi quando basta",
+    "au": "audio/009e0f8150e37616.mp3",
     "t": "A"
    },
    {
     "n": 6,
     "en": "better than expected_",
     "it": "è andata meglio del previsto",
+    "au": "audio/a5df9d24980a3ea7.mp3",
     "ex": "Ho dormito meglio del previsto",
     "t": "O"
    },
@@ -46,24 +52,28 @@
     "n": 7,
     "en": "Remind me _",
     "it": "Ricordami di lavarlo..... ti ricorderò",
+    "au": "audio/8e67d68e2663753c.mp3",
     "t": "A"
    },
    {
     "n": 8,
     "en": "Whats inside _?",
     "it": "cosa c'è dentro?",
+    "au": "audio/1dedb2f37da50a04.mp3",
     "t": "A"
    },
    {
     "n": 9,
     "en": "How we doing_?",
     "it": "Come siamo messi?",
+    "au": "audio/0dd8454914edf8dc.mp3",
     "t": "A"
    },
    {
     "n": 10,
     "en": "Want half_?",
     "it": "ne vuoi la metà?....vuoi un morso?",
+    "au": "audio/d24c59c6c6440166.mp3",
     "ex": "vuoi un morso?",
     "t": "E"
    },
@@ -71,12 +81,14 @@
     "n": 11,
     "en": "Phone dead _",
     "it": "il mio telefono è scarico",
+    "au": "audio/7aa41ede7fd0f501.mp3",
     "t": "D"
    },
    {
     "n": 12,
     "en": "Remind you of _",
     "it": "Ti ricorda me?... Mi somiglia?",
+    "au": "audio/2991b290506d0ed9.mp3",
     "ex": "Mi somiglia",
     "t": "P"
    },
@@ -84,6 +96,7 @@
     "n": 13,
     "en": "already asleep_",
     "it": "Quando ho acceso la serie, ti eri già addormentata... Quando ho acceso la serie, si era già addormentata.",
+    "au": "audio/b9dccafc4db0bb03.mp3",
     "ex": "Quando ho acceso la serie, si era già addormentata.",
     "t": "D"
    },
@@ -91,12 +104,14 @@
     "n": 14,
     "en": "pronuciation_??",
     "it": "Non so come si pronuncia... correggetemi la pronuncia",
+    "au": "audio/d4216e024d8a48fe.mp3",
     "t": "A"
    },
    {
     "n": 15,
     "en": "May i ask_?",
     "it": "Posso chiederti un po’ di pane?",
+    "au": "audio/a44cac00e95eb960.mp3",
     "ex": "Posso chiederti una cosa?",
     "t": "A"
    },
@@ -104,6 +119,7 @@
     "n": 16,
     "en": "He remembered me_",
     "it": "Lui si ricordava di me",
+    "au": "audio/d3f938e866a126bd.mp3",
     "ex": "Ti sei ricordato di me",
     "t": "P"
    },
@@ -111,12 +127,14 @@
     "n": 17,
     "en": "Miss me_?",
     "it": "Ti sono mancato?",
+    "au": "audio/78a272e57e252281.mp3",
     "t": "P"
    },
    {
     "n": 18,
     "en": "It's been a while _",
     "it": "È passato molto tempo dall'ultima volta che ho mangiato così bene.",
+    "au": "audio/d64b90b93d5a11c1.mp3",
     "ex": "È passato {un sacco di}{molto}{tanto} tempo {da quando}{dall'ultima volta che} ...ho preso un volo da qui ...ho mangiato così bene",
     "t": "T"
    },
@@ -124,12 +142,14 @@
     "n": 19,
     "en": "we agree on_",
     "it": "siamo d’accordo sul fatto che",
+    "au": "audio/048748d8692bcc19.mp3",
     "t": "O"
    },
    {
     "n": 20,
     "en": "last time we saw each_",
     "it": "L’ultima volta che ci siamo visti…",
+    "au": "audio/cc58022cdc4c1f75.mp3",
     "t": "P"
    },
    {
@@ -143,12 +163,14 @@
     "n": 22,
     "en": "u just jelly_",
     "it": "Sei solo gelosa",
+    "au": "audio/18f5d5b261bd5e0b.mp3",
     "t": "F"
    },
    {
     "n": 23,
     "en": "when u close_?",
     "it": "Scusa ma tra quanto chiudete",
+    "au": "audio/5f8177526c78a558.mp3",
     "t": "E"
    },
    {
@@ -162,6 +184,7 @@
     "n": 25,
     "en": "watch out_",
     "it": "Attenti a questo... Attenta a questo",
+    "au": "audio/fcee9f070719c3ba.mp3",
     "ex": "Attenta a questo (f)",
     "t": "D"
    },
@@ -169,6 +192,7 @@
     "n": 26,
     "en": "as long as_",
     "it": "Ti aiuto, basta che mi prometti di darmi un bacino..",
+    "au": "audio/61f20999df10e946.mp3",
     "ex": "vengo, ma solo se ci fermiamo prima qui",
     "t": "O"
    },
@@ -183,6 +207,7 @@
     "n": 28,
     "en": "Hate being told off",
     "it": "Odio quando mi rimproverano, soprattutto per cose piccole.",
+    "au": "audio/717aa1ef575d02ab.mp3",
     "ex": "Odio quando vengo rimproverato, soprattutto per cose piccole",
     "t": "F"
    },
@@ -204,24 +229,28 @@
     "n": 31,
     "en": "Depends... delay",
     "it": "Dipende dall’autobus e dal ritardo",
+    "au": "audio/10f455b933afd4b7.mp3",
     "t": "O"
    },
    {
     "n": 32,
     "en": "Depends... weather",
     "it": "Dipende dal tempo. Dipende dal lavoro",
+    "au": "audio/66ab6883e44e1371.mp3",
     "t": "O"
    },
    {
     "n": 33,
     "en": "Depends.. situation",
     "it": "Dipende dalla situazione e dipende da come va",
+    "au": "audio/60ddef77aaec5727.mp3",
     "t": "O"
    },
    {
     "n": 34,
     "en": "Its so massive_",
     "it": "Ma quanto è enorme!",
+    "au": "audio/c57bac06e2ef01a1.mp3",
     "t": "F"
    },
    {
@@ -356,12 +385,14 @@
     "n": 53,
     "en": "There a powerpoint?",
     "it": "C'è una presa ?",
+    "au": "audio/8b91c1e00cce1855.mp3",
     "t": "A"
    },
    {
     "n": 54,
     "en": "Im shocked",
     "it": "Sono un po' scioccato.",
+    "au": "audio/0f34607321f25353.mp3",
     "t": "F"
    },
    {
@@ -516,6 +547,7 @@
     "n": 76,
     "en": "We had something come up, cant make it",
     "it": "Ci è saltato fuori un imprevisto, non riusciamo a venire.",
+    "au": "audio/3f6027d9470e178e.mp3",
     "t": "T"
    },
    {
@@ -536,12 +568,14 @@
     "n": 79,
     "en": "You lied, you told a lie, you are a liar",
     "it": "Hai mentito, hai detto una bugia, sei una bugiarda.",
+    "au": "audio/cbcf762f9efd515c.mp3",
     "t": "F"
    },
    {
     "n": 80,
     "en": "Until - i have had my coffee, ill wait until you arrive",
     "it": "Nessuno mi parli finché non avrò bevuto il caffè. Ti aspetto finché non arrivi.",
+    "au": "audio/ea807c7db1ee06dc.mp3",
     "ex": "fino a quando arrivo, Non esco fino a quando finisco (fino a quando or finche non)",
     "no": "Non esco finché non finisco. ⭐ Non esco fino a quando finisco.",
     "t": "T"
@@ -558,6 +592,7 @@
     "n": 82,
     "en": "Regarding the ...",
     "it": "Riguardo al viaggio, cosa facciamo?... Per il viaggio, che facciamo?... A proposito di ieri, dove è finito?",
+    "au": "audio/2b8462d2b27fbdd0.mp3",
     "ex": "Per + topic → casual everyday organizing/planning; Riguardo a → more explicit “regarding”; A proposito di → introduces a topic naturally in conversation",
     "t": "O"
    },
@@ -572,6 +607,7 @@
     "n": 84,
     "en": "Have you ever been?",
     "it": "Sei mai stato in Australia?... Sei mai stato a Roma?... Vengo dall'Australia, ci sei mai stato?",
+    "au": "audio/60062624bb135e8f.mp3",
     "no": "più naturale quando il luogo è già chiaro",
     "t": "A"
    },
@@ -579,6 +615,7 @@
     "n": 85,
     "en": "Im telling you.. im not worried at all",
     "it": "Te lo dico, non sono affatto preoccupato. Non sono per niente preoccupato.",
+    "au": "audio/f08814d52c0a25de.mp3",
     "ex": "Non capisco affatto, Non mi piace affatto",
     "t": "F"
    },
@@ -586,30 +623,35 @@
     "n": 86,
     "en": "Do you feel up to..",
     "it": "Te la senti di uscire",
+    "au": "audio/0366ae7140c61b97.mp3",
     "t": "A"
    },
    {
     "n": 87,
     "en": "Ordering Takeaway pizzas",
     "it": "Fate anche d’asporto? - Posso ordinare una pizza da asporto?",
+    "au": "audio/2c702658ee04a2c9.mp3",
     "t": "E"
    },
    {
     "n": 88,
     "en": "Do you have something in mind",
     "it": "Hai qualcosa in mente?",
+    "au": "audio/77f94ab7d66b517e.mp3",
     "t": "A"
    },
    {
     "n": 89,
     "en": "Can i make a suggestion",
     "it": "Posso fare una proposta?",
+    "au": "audio/4df7ecae01828165.mp3",
     "t": "A"
    },
    {
     "n": 90,
     "en": "Not crazy about it",
     "it": "non mi fa impazzire",
+    "au": "audio/37183019dac96a44.mp3",
     "ex": "Non lo fa impazzire; “Ti piace il sushi? “Mah, non mi fa impazzire. “Com’è il film? - “Carino, ma non mi fa impazzire.”",
     "t": "O"
    }
@@ -637,6 +679,7 @@
     "n": 3,
     "en": "I fell off my bike",
     "it": "Sono caduto dalla bici.",
+    "au": "audio/56fa3005b131bfeb.mp3",
     "t": "D"
    },
    {
@@ -664,6 +707,7 @@
     "n": 7,
     "en": "Update me what you do",
     "it": "Aggiornami su cosa fai.",
+    "au": "audio/8db8d8de549e69bd.mp3",
     "t": "A"
    },
    {
@@ -713,6 +757,7 @@
     "n": 14,
     "en": "What are you doing in italy?!",
     "it": "Che ci fai in Italia? Per il cibo, ovviamente. Mi hanno detto che qui il caffè era migliore.",
+    "au": "audio/1ed128fd66ebc014.mp3",
     "t": "A"
    },
    {
@@ -741,6 +786,7 @@
     "n": 18,
     "en": "Im struggling.. i struggle to ..",
     "it": "Faccio fatica a concentrarmi... Faccio fatica a esprimermi in italiano... Faccio fatica a finire questo lavoro",
+    "au": "audio/9846d871cbf01999.mp3",
     "t": "F"
    },
    {
@@ -754,6 +800,7 @@
     "n": 20,
     "en": "I don't eat meat anymore",
     "it": "Non mangio più carne.",
+    "au": "audio/2a569feb5389f31c.mp3",
     "t": "E"
    },
    {
@@ -781,18 +828,21 @@
     "n": 24,
     "en": "We got lost in conversation",
     "it": "Ci siamo persi a chiacchierare.",
+    "au": "audio/7744504f7d49d36d.mp3",
     "t": "P"
    },
    {
     "n": 25,
     "en": "Changed my mind",
     "it": "Ho cambiato idea. Cambio di programma.",
+    "au": "audio/0d3724568246e826.mp3",
     "t": "O"
    },
    {
     "n": 26,
     "en": "Is anyone here?",
     "it": "C'è qualcuno?",
+    "au": "audio/09dc4dc69c8c0a7a.mp3",
     "t": "A"
    },
    {
@@ -828,6 +878,7 @@
     "n": 31,
     "en": "Nothing to worry about",
     "it": "Non c'è niente di cui preoccuparsi. Non c'è nulla di cui preoccuparsi",
+    "au": "audio/b6aa6f9737b2c9ab.mp3",
     "t": "F"
    },
    {
@@ -876,6 +927,7 @@
     "n": 38,
     "en": "My feeling were hurt",
     "it": "Mi sono offeso",
+    "au": "audio/04b917d571660cac.mp3",
     "t": "F"
    },
    {
@@ -889,6 +941,7 @@
     "n": 40,
     "en": "As long as you are okay",
     "it": "Finché stai bene tu",
+    "au": "audio/3af82e0b0009c07d.mp3",
     "t": "P"
    },
    {
@@ -980,6 +1033,7 @@
     "n": 53,
     "en": "I would like you to speak to me in italian",
     "it": "Mi dispiace, ma vorrei che tu mi parlassi in italiano.",
+    "au": "audio/85e6ae38cdf562b6.mp3",
     "t": "A"
    },
    {
@@ -993,6 +1047,7 @@
     "n": 55,
     "en": "Common, it will be good for you",
     "it": "Dai, ti farà bene... Credo che ti faccia bene.",
+    "au": "audio/b3bcd2540ab8e148.mp3",
     "t": "O"
    },
    {
@@ -1034,6 +1089,7 @@
     "n": 61,
     "en": "Fancy a quick fling",
     "it": "Ti va una scappatella veloce con un caffè fresco?",
+    "au": "audio/e50842bcdfb116ad.mp3",
     "t": "E"
    },
    {
@@ -1117,6 +1173,7 @@
     "n": 73,
     "en": "I woke up alot last night",
     "it": "Mi sono svegliato un sacco di volte stanotte.",
+    "au": "audio/3d5c92b995d32f42.mp3",
     "t": "D"
    },
    {
@@ -1137,12 +1194,14 @@
     "n": 76,
     "en": "It will be good for you to do yoga",
     "it": "Ti farà bene fare yoga.",
+    "au": "audio/c293ce3dfc974dd6.mp3",
     "t": "O"
    },
    {
     "n": 77,
     "en": "I called to say goodnight",
     "it": "Ti ho chiamato per darti la buonanotte.",
+    "au": "audio/224e77bcb230436d.mp3",
     "t": "P"
    },
    {
@@ -1177,6 +1236,7 @@
     "n": 82,
     "en": "Espically, Basically, Mainly",
     "it": "Sono stanco, soprattutto dopo il weekend scorso. Fondamentalmente non cambia niente. Principalmente per questo motivo ho deciso di andare.",
+    "au": "audio/da604105b9bc770e.mp3",
     "t": "O"
    },
    {
@@ -1239,6 +1299,7 @@
     "n": 91,
     "en": "I can get used to this",
     "it": "Mi ci potrei abituare.",
+    "au": "audio/2fbe36beb2d68343.mp3",
     "t": "F"
    },
    {
@@ -1279,6 +1340,7 @@
     "n": 3,
     "en": "It would be nice to go on a trip together",
     "it": "Sarebbe bello fare un viaggio insieme.",
+    "au": "audio/f703b262bc8051a0.mp3",
     "t": "T"
    },
    {
@@ -1299,6 +1361,7 @@
     "n": 6,
     "en": "We'll continue this conversation tonight",
     "it": "Proseguiamo il discorso stasera. Continuiamo a parlarne stasera.",
+    "au": "audio/cc367a60d3bc0f58.mp3",
     "t": "T"
    },
    {
@@ -1347,6 +1410,7 @@
     "n": 13,
     "en": "You dont know how imporatant this is to me",
     "it": "Non sai quanto sia importante per me.",
+    "au": "audio/524486e81d090ff5.mp3",
     "t": "P"
    },
    {
@@ -1374,12 +1438,14 @@
     "n": 17,
     "en": "Now and then, i wake up early",
     "it": "Ogni tanto mi sveglio presto.",
+    "au": "audio/7b32390aa9cbdf95.mp3",
     "t": "T"
    },
    {
     "n": 18,
     "en": "I just returned from Rick's",
     "it": "Sono appena tornata da Rick.",
+    "au": "audio/1f257dc0d21895fc.mp3",
     "t": "D"
    },
    {
@@ -1526,6 +1592,7 @@
     "n": 39,
     "en": "last night was definitely better",
     "it": "Ma ieri sera è andata decisamente meglio.",
+    "au": "audio/adeed43d4fd40064.mp3",
     "t": "F"
    },
    {
@@ -1539,6 +1606,7 @@
     "n": 41,
     "en": "If it's not soup, it's wet bread",
     "it": "Se non è zuppa, è pan bagnato.",
+    "au": "audio/fd2da4a0bb0689e6.mp3",
     "t": "O"
    },
    {
@@ -1573,6 +1641,7 @@
     "n": 46,
     "en": "I need to act more like a fun person",
     "it": "Dovrei comportarmi più da persona divertente.",
+    "au": "audio/a4d3c9d4f3af9d8c.mp3",
     "t": "F"
    },
    {
@@ -1593,12 +1662,14 @@
     "n": 49,
     "en": "I had it, but i got rid of it",
     "it": "Ce l'avevo, ma me ne sono liberato.",
+    "au": "audio/72f11f7f6652fc5c.mp3",
     "t": "D"
    },
    {
     "n": 50,
     "en": "Get rid of your stuff",
     "it": "Togli la tua roba.",
+    "au": "audio/3de37932e247bb62.mp3",
     "t": "D"
    },
    {
@@ -1612,6 +1683,7 @@
     "n": 52,
     "en": "Im not sure. but from the top of my head",
     "it": "Non sono sicuro, ma a memoria direi che è a 10 km.",
+    "au": "audio/b4e37330c2364f3a.mp3",
     "t": "O"
    },
    {
@@ -1709,6 +1781,7 @@
     "n": 66,
     "en": "You make me happy and this is everything",
     "it": "Mi rendi felice, e questo è tutto.",
+    "au": "audio/2db57d1caaeefbb2.mp3",
     "t": "P"
    },
    {
@@ -1736,6 +1809,7 @@
     "n": 70,
     "en": "I want to feel close to you",
     "it": "Voglio sentirmi vicino a te.",
+    "au": "audio/f86c7c4328ac96c0.mp3",
     "t": "P"
    },
    {
@@ -1777,6 +1851,7 @@
     "n": 76,
     "en": "I thought i was late. I thought i made a mistake",
     "it": "Pensavo di essere in ritardo. Pensavo di aver sbagliato.",
+    "au": "audio/934449157cf7c42c.mp3",
     "t": "O"
    },
    {
@@ -1804,12 +1879,14 @@
     "n": 80,
     "en": "I dont like the film, but ill watch it anyway",
     "it": "Il film non mi piace, ma lo guarderò comunque.",
+    "au": "audio/ae8f906e37e50e93.mp3",
     "t": "O"
    },
    {
     "n": 81,
     "en": "Ill take the fish, actually (instead) ill take the meat",
     "it": "Prendo il pesce, anzi no, prendo la carne.",
+    "au": "audio/5fabaf4ec12e1599.mp3",
     "t": "E"
    },
    {
@@ -1851,6 +1928,7 @@
     "n": 87,
     "en": "I thought you were feeling bad",
     "it": "Pensavo che ti sentissi male.",
+    "au": "audio/159979e35be348c0.mp3",
     "t": "P"
    }
   ]
@@ -1863,6 +1941,7 @@
     "n": 1,
     "en": "I need to get used to it",
     "it": "Mi ci devo abituare",
+    "au": "audio/382bd7ad81dd74ba.mp3",
     "ex": "Devo abituarmi",
     "no": "ci refers back to the situation; locals almost always include it.",
     "t": "D"
@@ -1871,6 +1950,7 @@
     "n": 2,
     "en": "I had a great time",
     "it": "Me la sono spassata",
+    "au": "audio/b910437b65511fef.mp3",
     "ex": "Mi sono divertito/a",
     "no": "Reflexive past needs essere — divertita if speaker is female.",
     "t": "F"
@@ -1879,6 +1959,7 @@
     "n": 3,
     "en": "It depends",
     "it": "Dipende",
+    "au": "audio/aa07c3c31cc9a706.mp3",
     "ex": "Secondo me... (if giving your take)",
     "no": "One word does the job; no filler needed.",
     "t": "O"
@@ -1887,6 +1968,7 @@
     "n": 4,
     "en": "Let me know",
     "it": "Fammelo sapere",
+    "au": "audio/6344ff4be053a13d.mp3",
     "ex": "Dimmi",
     "no": "Fammelo = fammi + lo, contracted. Very natural in texts and speech.",
     "t": "A"
@@ -1895,6 +1977,7 @@
     "n": 5,
     "en": "I am not in the mood",
     "it": "Non ho voglia",
+    "au": "audio/ffdecc17e63d15d7.mp3",
     "ex": "Non me la sento",
     "no": "Ho voglia is the go-to; non me la sento implies a deeper reluctance.",
     "t": "F"
@@ -1903,6 +1986,7 @@
     "n": 6,
     "en": "We figured it out",
     "it": "Ce la siamo cavata",
+    "au": "audio/855d46c395c60d60.mp3",
     "ex": "Abbiamo risolto",
     "no": "Cavarsela = to manage/get by. Ce la siamo cavata is warmer and more colloquial.",
     "t": "D"
@@ -1911,6 +1995,7 @@
     "n": 7,
     "en": "It does not matter",
     "it": "Non importa",
+    "au": "audio/90563e48ea50a1e8.mp3",
     "ex": "Lascia perdere",
     "no": "Lascia perdere (forget it) is stronger — use it when you want to drop something entirely.",
     "t": "O"
@@ -1919,6 +2004,7 @@
     "n": 8,
     "en": "I am running late",
     "it": "Sono in ritardo",
+    "au": "audio/48c5c30ea7d34727.mp3",
     "ex": "Sto arrivando (if en route)",
     "no": "Sono in ritardo is neutral fact; sto arrivando reassures the other person you are moving.",
     "t": "T"
@@ -1927,6 +2013,7 @@
     "n": 9,
     "en": "Can you do me a favour",
     "it": "Mi fai un favore",
+    "au": "audio/936459a4f2d509f7.mp3",
     "ex": "Mi dai una mano",
     "no": "Mi dai una mano (give me a hand) is the more casual, everyday version.",
     "t": "A"
@@ -1935,6 +2022,7 @@
     "n": 10,
     "en": "I will think about it",
     "it": "Ci penserò.",
+    "au": "audio/42c5e7693ee4c098.mp3",
     "ex": "Ci devo pensare",
     "no": "Ci penso io implies you are taking ownership; ci devo pensare means you genuinely need time.",
     "t": "O"
@@ -1943,6 +2031,7 @@
     "n": 11,
     "en": "I can get used to that",
     "it": "Mi ci posso abituare",
+    "au": "audio/2d065ab70a9f511d.mp3",
     "ex": "Mi ci abituerò, vedrai",
     "no": "Mi ci posso abituare — the ci refers back to the situation; locals almost always include it.",
     "t": "D"
@@ -1951,6 +2040,7 @@
     "n": 12,
     "en": "Have fun tonight, guys",
     "it": "Divertitevi stasera, ragazzi",
+    "au": "audio/764deea4cb1e1cce.mp3",
     "ex": "Fatevi una bella serata, ragazzi",
     "no": "Divertirsi is reflexive — use divertitevi for a group, divertiti for one person.",
     "t": "P"
@@ -1959,6 +2049,7 @@
     "n": 13,
     "en": "I probably left it at home",
     "it": "Probabilmente l'ho lasciato a casa.",
+    "au": "audio/119e97dad7e5617f.mp3",
     "ex": "Mi sa che l'ho lasciato a casa",
     "no": "Past participle agreement: lasciato stays masculine here since the object (it) is unspecified.",
     "t": "D"
@@ -1967,6 +2058,7 @@
     "n": 14,
     "en": "She got used to the new schedule",
     "it": "Si è abituata al nuovo orario",
+    "au": "audio/50b370d48a138cfe.mp3",
     "no": "Reflexive past always needs essere + agreement — abituata if the speaker/subject is female.",
     "t": "D"
    },
@@ -1974,6 +2066,7 @@
     "n": 15,
     "en": "We should book the tickets soon",
     "it": "Dovremmo prenotare presto i biglietti",
+    "au": "audio/719fac070f23d757.mp3",
     "ex": "Meglio prenotare i biglietti al più presto",
     "t": "T"
    },
@@ -1981,6 +2074,7 @@
     "n": 16,
     "en": "Clues were everywhere in that film",
     "it": "C’erano indizi ovunque in quel film",
+    "au": "audio/8a29f307df4b5ddb.mp3",
     "no": "Indizi is the plural of indizio — clues/evidence.",
     "t": "O"
    },
@@ -1988,6 +2082,7 @@
     "n": 17,
     "en": "It won’t let me do it / It stops me doing it",
     "it": "Non me lo fa fare",
+    "au": "audio/d61c475ff8bb0646.mp3",
     "ex": "Non mi lascia farlo",
     "no": "Fare + infinitive is the causative — “non me lo fa fare” is the natural version, more common than “non mi lascia.”",
     "t": "D"
@@ -1996,6 +2091,7 @@
     "n": 18,
     "en": "I took my clothes off / I got undressed",
     "it": "Mi sono tolto i vestiti",
+    "au": "audio/150c92db26b9b5b2.mp3",
     "ex": "Mi sono spogliato",
     "no": "Reflexive past + essere; togliersi i vestiti is a bit literal — spogliarsi is the go-to verb for getting undressed.",
     "t": "D"
@@ -2004,6 +2100,7 @@
     "n": 19,
     "en": "There’s no feeling like being here",
     "it": "Non c'è niente come stare qui.",
+    "au": "audio/768829f8c60d4850.mp3",
     "ex": "Non c'è niente di meglio che stare qui",
     "no": "Added “qui” to complete the thought; “non c’è niente come...” is actually the more natural way to say this.",
     "t": "F"
@@ -2012,6 +2109,7 @@
     "n": 20,
     "en": "In front of us / Ahead of us",
     "it": "Davanti a noi",
+    "au": "audio/43e2d27cac3b0ff2.mp3",
     "ex": "Di fronte a noi",
     "no": "Davanti a and di fronte a are interchangeable for “in front of” — davanti a is the more everyday choice.",
     "t": "D"
@@ -2020,6 +2118,7 @@
     "n": 21,
     "en": "The way he/she does things / His/her manner",
     "it": "Il suo modo di fare",
+    "au": "audio/edfd16b29a968043.mp3",
     "ex": "Il suo stile",
     "no": "“Modo di fare” describes someone’s general manner/attitude, broader than just “style.”",
     "t": "P"
@@ -2028,6 +2127,7 @@
     "n": 22,
     "en": "How long before we go? / When do we pass through?",
     "it": "Fra quanto passiamo?",
+    "au": "audio/4b7c0e617cac9b8b.mp3",
     "ex": "Quanto manca prima di partire?",
     "no": "“Fra quanto” = “in how long” — the standard way to ask about timing.",
     "t": "T"
@@ -2036,6 +2136,7 @@
     "n": 23,
     "en": "I didn’t think it would be this easy",
     "it": "Non pensavo sarebbe stato così facile",
+    "au": "audio/ecd3d48c94639b28.mp3",
     "ex": "Non pensavo fosse così facile",
     "no": "Conditional-in-the-past (sarebbe stato) is correct — corrected from “sarrebe.”",
     "t": "O"
@@ -2044,6 +2145,7 @@
     "n": 24,
     "en": "I’m quite disappointed in you",
     "it": "Sono piuttosto deluso da te",
+    "au": "audio/fecb91b127e96373.mp3",
     "ex": "Mi hai deluso parecchio",
     "no": "“Deluso da te” stays neutral; “mi hai deluso” shifts focus onto the action — both natural.",
     "t": "F"
@@ -2052,6 +2154,7 @@
     "n": 25,
     "en": "Who knows who he/she learned it from",
     "it": "Chissà da chi lo avrà imparato",
+    "au": "audio/fecd401fa3571034.mp3",
     "ex": "Chissà chi glielo ha insegnato",
     "no": "Future of probability (avrà imparato) expresses a guess about the past — very common construction.",
     "t": "O"
@@ -2060,6 +2163,7 @@
     "n": 26,
     "en": "He/she/it could die",
     "it": "Potrebbe morire",
+    "au": "audio/f359a0ef33636def.mp3",
     "ex": "Rischia di morire",
     "no": "Potrebbe is plain possibility; rischia di adds a sense of danger.",
     "t": "D"
@@ -2068,6 +2172,7 @@
     "n": 27,
     "en": "It’s already cleaner than this, what more do you want?",
     "it": "È già più pulito di così, cosa vuoi di più?",
+    "au": "audio/13edf519ad72094f.mp3",
     "ex": "È già pulitissimo, cosa vuoi di più",
     "no": "“Cosa vuoi” tacked on the end works as a rhetorical shrug — very colloquial.",
     "t": "O"
@@ -2076,6 +2181,7 @@
     "n": 28,
     "en": "Clues / Evidence",
     "it": "Indizi",
+    "au": "audio/600a29d81a348cdf.mp3",
     "ex": "Prove",
     "no": "Plural of indizio; prove is stronger — actual proof vs. a hint or clue.",
     "t": "O"
@@ -2084,6 +2190,7 @@
     "n": 29,
     "en": "I think so / It seems likely",
     "it": "Mi sa di sì",
+    "au": "audio/4235978d4806b5ab.mp3",
     "ex": "Penso di sì",
     "no": "“Mi sa” is the casual, gut-feeling version of “I think”; corrected si → sì (needs the accent for “yes”).",
     "t": "O"
@@ -2092,6 +2199,7 @@
     "n": 30,
     "en": "You don’t have to pretend to be happy",
     "it": "Non devi fingere di essere felice",
+    "au": "audio/1d247877f8563b41.mp3",
     "ex": "Non devi far finta di essere felice",
     "no": "Fingere di + infinitive always needs “di” — corrected from “fingere essere.”",
     "t": "F"
@@ -2100,6 +2208,7 @@
     "n": 31,
     "en": "It feels good here / One feels at ease here",
     "it": "Si sta bene",
+    "au": "audio/025061a41e87095f.mp3",
     "ex": "Si sta proprio bene qui",
     "no": "Impersonal “si” construction — describes a general feeling of comfort in a place.",
     "t": "F"
@@ -2108,6 +2217,7 @@
     "n": 32,
     "en": "Upside down / Somersault",
     "it": "Capovolta",
+    "au": "audio/c39b8126d01325a7.mp3",
     "ex": "Fare una capriola",
     "no": "Capovolta works as an adjective (upside down) or a noun for the flip/somersault itself.",
     "t": "D"
@@ -2116,6 +2226,7 @@
     "n": 33,
     "en": "Good try! / Nice attempt!",
     "it": "Bel tentativo",
+    "au": "audio/88bab18eb7c616db.mp3",
     "ex": "Ci hai provato!",
     "no": "Corrected tenativo → tentativo; “ci hai provato” praises the effort itself rather than the result.",
     "t": "P"
@@ -2124,6 +2235,7 @@
     "n": 34,
     "en": "My oldest / long-standing friend",
     "it": "La mia amica storica",
+    "au": "audio/6d1717d86eb40193.mp3",
     "ex": "La mia amica di sempre",
     "no": "“Storica” here means “long-time,” not literally historical — common in casual Italian.",
     "t": "P"
@@ -2132,6 +2244,7 @@
     "n": 35,
     "en": "Are you taking the piss? / You’re kidding me!",
     "it": "Mi prendi per il culo",
+    "au": "audio/c94a8734241a2407.mp3",
     "ex": "Mi stai prendendo in giro",
     "no": "Vulgar/informal register — prendere in giro is the polite equivalent with the same meaning.",
     "t": "F"
@@ -2140,6 +2253,7 @@
     "n": 36,
     "en": "I haven’t seen Marco for two weeks",
     "it": "Non vedo Marco da due settimane",
+    "au": "audio/b529034c7b6465c6.mp3",
     "ex": "Sono due settimane che non vedo Marco",
     "no": "Present tense + “da” for an action continuing up to now — the standard construction.",
     "t": "P"
@@ -2148,6 +2262,7 @@
     "n": 37,
     "en": "I haven’t seen Marco for two weeks",
     "it": "È da due settimane che non vedo Marco",
+    "au": "audio/5182e7ed156f8631.mp3",
     "ex": "Non vedo Marco da due settimane",
     "no": "Fronting “è da...” puts more emphasis on the duration than the plain “da” version.",
     "t": "P"
@@ -2156,6 +2271,7 @@
     "n": 38,
     "en": "He/it must have taken a really long time",
     "it": "Deve averci messo un sacco di tempo",
+    "au": "audio/ae518d4ed1aab07c.mp3",
     "ex": "Ci avrà messo un’eternità",
     "no": "“Metterci” + time is the idiom for “it takes [someone] [time]”; dovere + past infinitive expresses a strong guess.",
     "t": "T"
@@ -2164,6 +2280,7 @@
     "n": 39,
     "en": "Then it stops me / Then it blocks me",
     "it": "Poi mi blocca",
+    "au": "audio/93c46bce35558c3a.mp3",
     "ex": "Poi mi impedisce di andare avanti",
     "no": "Non-human subject (an app, a system) doing the blocking — bloccare covers literal and figurative stopping.",
     "t": "D"
@@ -2172,6 +2289,7 @@
     "n": 40,
     "en": "There are more than 3,000 of them",
     "it": "Ce ne sono più di 3000",
+    "au": "audio/0327bc7307db5ce6.mp3",
     "ex": "Sono oltre 3000",
     "no": "“Ce ne sono” = existential “there are” + “ne” replacing the counted item — don’t drop the “ne.”",
     "t": "D"
@@ -2180,6 +2298,7 @@
     "n": 41,
     "en": "I need to lie down",
     "it": "Ho bisogno di sdraiarmi",
+    "au": "audio/9aa19e71677a41a2.mp3",
     "ex": "Devo stendermi un attimo",
     "no": "Sdraiarsi and stendersi both mean “to lie down”; stendersi feels a touch more casual.",
     "t": "D"
@@ -2188,6 +2307,7 @@
     "n": 42,
     "en": "This is my reasoning",
     "it": "Questo è il mio ragionamento",
+    "au": "audio/f25e139584a7fe53.mp3",
     "ex": "Ecco come ragiono io",
     "no": "“Ecco come ragiono io” sounds more natural in conversation than the noun form.",
     "t": "O"
@@ -2196,6 +2316,7 @@
     "n": 43,
     "en": "It would have taken me a whole morning to do it",
     "it": "Ci avrei messo una mattinata a farlo",
+    "au": "audio/51c9c51aabac9553.mp3",
     "ex": "Mi ci sarebbe voluta una mattinata intera",
     "no": "Corrected mattina → mattinata — mattinata frames it as a whole morning span, not just “morning” generically.",
     "t": "T"
@@ -2204,6 +2325,7 @@
     "n": 44,
     "en": "You made him do it",
     "it": "Glielo hai fatto fare",
+    "au": "audio/9376189503826b2a.mp3",
     "ex": "L’hai costretto a farlo",
     "no": "Causative fare + infinitive; costringere implies more force/pressure than the neutral causative.",
     "t": "P"
@@ -2212,6 +2334,7 @@
     "n": 45,
     "en": "Misunderstanding",
     "it": "Malinteso",
+    "au": "audio/22b4934d2a925975.mp3",
     "ex": "Un equivoco",
     "no": "Near-synonyms; malinteso leans slightly more toward a communication mix-up.",
     "t": "P"
@@ -2220,6 +2343,7 @@
     "n": 46,
     "en": "Unease / Discomfort / Awkwardness",
     "it": "Disagio",
+    "au": "audio/ba7f6be3c7cc50e8.mp3",
     "ex": "Imbarazzo",
     "no": "Disagio is broader (physical or social unease); imbarazzo is specifically embarrassment.",
     "t": "F"
@@ -2228,6 +2352,7 @@
     "n": 47,
     "en": "Leave me alone / Let go of me",
     "it": "Mollami",
+    "au": "audio/ace72f9bf9cc03d0.mp3",
     "ex": "Lasciami stare",
     "no": "Mollare here = “let go/drop it”; imperative + “mi” attached, informal tone.",
     "t": "F"
@@ -2236,6 +2361,7 @@
     "n": 48,
     "en": "My ears are still developing.",
     "it": "Mi si stanno ancora sviluppando le orecchie.",
+    "au": "audio/68cdc88cbbae979f.mp3",
     "ex": "Le mie orecchie si stanno ancora sviluppando.",
     "no": "Indirect object construction (mi... le orecchie) is more natural than leading with the possessive.",
     "t": "D"
@@ -2244,6 +2370,7 @@
     "n": 49,
     "en": "Can you tell me how it works?",
     "it": "Mi sai dire come funziona?",
+    "au": "audio/d52f40e0d49decf3.mp3",
     "ex": "Puoi dirmi come funziona?",
     "no": "Restructured — “mi sai” needs “dire” right after it; sapere here means “are you able to.”",
     "t": "A"
@@ -2252,6 +2379,7 @@
     "n": 50,
     "en": "Jordan is a pain / a drag",
     "it": "Jordan è una rottura",
+    "au": "audio/da56559741d04c9d.mp3",
     "ex": "Jordan è una palla",
     "no": "Corrected the English possessive to “è”; “una rottura (di scatole)” and “una palla” both mean someone annoying.",
     "t": "P"
@@ -2260,6 +2388,7 @@
     "n": 51,
     "en": "There’s plenty of it",
     "it": "Ce n’è tanto",
+    "au": "audio/f42729f45b8da336.mp3",
     "ex": "Ce n’è in abbondanza",
     "no": "Corrected spacing/apostrophe from “C’è ne tanto” — ne attaches directly after ce, no space.",
     "t": "E"
@@ -2268,6 +2397,7 @@
     "n": 52,
     "en": "Let’s change the subject",
     "it": "Cambiamo discorso",
+    "au": "audio/f542651d21a9facc.mp3",
     "ex": "Parliamo d’altro",
     "no": "Both common; “parliamo d’altro” is a touch more casual/deflecting.",
     "t": "P"
@@ -2276,6 +2406,7 @@
     "n": 53,
     "en": "I’ll take care of him too",
     "it": "Mi occuperò anche di lui",
+    "au": "audio/446d56601b72c003.mp3",
     "ex": "Penserò anche a lui",
     "no": "Occuparsi di and pensare a both mean “to look after”; occuparsi sounds a bit more formal/responsible.",
     "t": "P"
@@ -2284,6 +2415,7 @@
     "n": 54,
     "en": "Infamous bastards",
     "it": "Bastardi infami",
+    "au": "audio/8ec3052cc1f65a34.mp3",
     "ex": "Pezzi di merda",
     "no": "Vulgar exclamation — infame intensifies bastardo, implying particularly despicable behavior.",
     "t": "F"
@@ -2292,6 +2424,7 @@
     "n": 55,
     "en": "I’m coming right away to open up",
     "it": "Vengo subito ad aprire",
+    "au": "audio/687871ca827b4076.mp3",
     "ex": "Arrivo, apro subito",
     "no": "Corrected aprirsi → aprire — non-reflexive here since you’re opening something (a door); venire a + infinitive needs “a.”",
     "t": "D"
@@ -2300,6 +2433,7 @@
     "n": 56,
     "en": "You’d already left",
     "it": "Te ne sei già andata",
+    "au": "audio/83439aa9a7082cbe.mp3",
     "ex": "Eri già andata via",
     "no": "Andarsene is reflexive + “ne”; “già” sits between the auxiliary and the past participle.",
     "t": "T"
@@ -2308,6 +2442,7 @@
     "n": 57,
     "en": "Did you watch any matches?",
     "it": "Hai guardato qualche partita?",
+    "au": "audio/cf2aa6087a1f0aac.mp3",
     "ex": "Hai visto qualche partita?",
     "no": "Guardare (watch actively) and vedere (catch/see) are both used for watching sports.",
     "t": "A"
@@ -2316,6 +2451,7 @@
     "n": 58,
     "en": "Who do you think will win?",
     "it": "Chi pensi che vincerà?",
+    "au": "audio/badfcbe6779ba808.mp3",
     "ex": "Chi credi che vinca?",
     "no": "“Pensare che” + future indicative is common in casual speech, even though “credere che” formally wants the subjunctive.",
     "t": "O"
@@ -2324,6 +2460,7 @@
     "n": 59,
     "en": "I missed a call",
     "it": "Ho perso una chiamata",
+    "au": "audio/277586a13b46c557.mp3",
     "ex": "Mi è arrivata una chiamata persa",
     "no": "“Perdere una chiamata” is the direct, everyday way to say it.",
     "t": "D"
@@ -2332,6 +2469,7 @@
     "n": 60,
     "en": "I’m moving over",
     "it": "Mi sposto; Lo spostiamo qui?; Spostiamolo, qui dà fastidio.",
+    "au": "audio/f7b913267ee801c2.mp3",
     "ex": "Mi sposto per farti passare",
     "no": "Reflexive spostarsi — used both literally (shifting position) and for stepping aside.",
     "t": "D"
@@ -2340,6 +2478,7 @@
     "n": 61,
     "en": "As long as you’re okay",
     "it": "Basta che tu stia bene",
+    "au": "audio/ff8f245f4d2d85e3.mp3",
     "ex": "L’importante è che tu stia bene",
     "no": "“Basta che” + subjunctive (stia) — a condition being sufficient always triggers the subjunctive.",
     "t": "P"
@@ -2348,6 +2487,7 @@
     "n": 62,
     "en": "Let’s go for a little walk",
     "it": "Facciamo un giretto",
+    "au": "audio/6cfb551025237835.mp3",
     "ex": "Andiamo a fare due passi",
     "no": "Giretto (diminutive of giro) makes it sound short and casual.",
     "t": "T"
@@ -2356,6 +2496,7 @@
     "n": 63,
     "en": "In my view, I have my doubts",
     "it": "Nel mio punto di vista, ho i miei dubbi",
+    "au": "audio/19375d29f1ad43c2.mp3",
     "ex": "Secondo me, ho i miei dubbi",
     "no": "Corrected visto→vista and miei→i miei; “secondo me” is actually the more natural way to say “in my view.”",
     "t": "O"
@@ -2364,6 +2505,7 @@
     "n": 64,
     "en": "Everyone asks me this question. Everyone asks me it.",
     "it": "Tutti mi fanno questa domanda. Me lo chiedono tutti.",
+    "au": "audio/7cfe4cfdfe68ca0b.mp3",
     "ex": "Me la fanno sempre, questa domanda.",
     "no": "Second sentence swaps to chiedere + double clitic (me lo) — the natural way to avoid repeating “questa domanda.”",
     "t": "A"
@@ -2372,6 +2514,7 @@
     "n": 65,
     "en": "I’ll move it right away.",
     "it": "Lo sposto subito.",
+    "au": "audio/c13c735cb4bb1eb9.mp3",
     "ex": "Lo sposto immediatamente.",
     "no": "Direct object “lo” attaches before spostare — present tense used for an immediate near-future action.",
     "t": "D"
@@ -2380,6 +2523,7 @@
     "n": 66,
     "en": "It got dark",
     "it": "Si è fatto buio",
+    "au": "audio/01f881406a1cf1ac.mp3",
     "ex": "È diventato buio",
     "no": "Added the accent; “si è fatto buio” is the standard impersonal way to describe darkness falling.",
     "t": "D"
@@ -2388,6 +2532,7 @@
     "n": 67,
     "en": "Who deals with dinosaurs?",
     "it": "Chi si occupa di dinosauri?",
+    "au": "audio/21e09732131cc11e.mp3",
     "ex": "Chi se ne occupa, dei dinosauri?",
     "no": "Occuparsi di = “to be in charge of/deal with” a topic or field.",
     "t": "A"
@@ -2396,6 +2541,7 @@
     "n": 68,
     "en": "I knew you would say that",
     "it": "Lo sapevo che l’avresti detto",
+    "au": "audio/806b0637c1a11c3f.mp3",
     "ex": "Lo sapevo che l’avresti detto tu",
     "no": "Conditional perfect (avresti detto) expresses “would say/would have said” from a past viewpoint.",
     "t": "O"
@@ -2404,6 +2550,7 @@
     "n": 69,
     "en": "You behave / you’re behaving",
     "it": "Ti comporti",
+    "au": "audio/2d78d9aaebada6bf.mp3",
     "ex": "Ti stai comportando (bene/male)",
     "no": "Comportarsi is reflexive; needs a completion (e.g. “ti comporti bene/male”) to be a full sentence — incomplete as captured.",
     "t": "P"
@@ -2412,6 +2559,7 @@
     "n": 70,
     "en": "Willing to stay here for kisses.",
     "it": "Disposta a stare qui per dei bacini.",
+    "au": "audio/1aa7cc0c9446c245.mp3",
     "ex": "Disposto a stare qui per dei bacini (if speaker is male)",
     "no": "“Disposta” is feminine — switch to “disposto” if the speaker is male.",
     "t": "P"
@@ -2420,6 +2568,7 @@
     "n": 71,
     "en": "I make an effort to speak Italian every day.",
     "it": "Mi sforzo di parlare italiano ogni giorno.",
+    "au": "audio/d0390031bab217e4.mp3",
     "ex": "Cerco di parlare italiano ogni giorno.",
     "no": "Sforzarsi di + infinitive — reflexive, always takes “di” before the verb.",
     "t": "D"
@@ -2428,6 +2577,7 @@
     "n": 72,
     "en": "Make a bit of an effort.",
     "it": "Sforzati un po’.",
+    "au": "audio/e4ffdfe61dee0d7d.mp3",
     "ex": "Impegnati un po’ di più.",
     "no": "Imperative of the reflexive sforzarsi — “un po’” softens it into a friendly nudge rather than a demand.",
     "t": "P"
@@ -2436,6 +2586,7 @@
     "n": 73,
     "en": "Climbing in the heat is demanding.",
     "it": "Salire con il caldo è impegnativo.",
+    "au": "audio/e1298a6cbeeca402.mp3",
     "ex": "Salire con questo caldo è una faticaccia.",
     "no": "Impegnativo = demanding in effort/commitment, not just physically tiring.",
     "t": "D"
@@ -2444,6 +2595,7 @@
     "n": 74,
     "en": "With this heat it’s really tiring.",
     "it": "Con questo caldo è davvero faticoso.",
+    "au": "audio/2f312a072c280cb6.mp3",
     "ex": "Con questo caldo ti stanchi subito.",
     "no": "Faticoso describes the activity as tiring, contrasting with impegnativo (more about effort/commitment).",
     "t": "D"
@@ -2452,6 +2604,7 @@
     "n": 75,
     "en": "The mosquitoes bit me.",
     "it": "Mi hanno punto le zanzare.",
+    "au": "audio/0e79c11bd93ea18e.mp3",
     "ex": "Le zanzare mi hanno punto.",
     "no": "Pungere (sting/bite) is the verb for insects — mordere is for mammal bites.",
     "t": "D"
@@ -2460,6 +2613,7 @@
     "n": 76,
     "en": "The mosquitoes are eating me alive!",
     "it": "Mi stanno massacrando le zanzare!",
+    "au": "audio/a8ba6167f286dd92.mp3",
     "ex": "Le zanzare mi stanno divorando!",
     "no": "Massacrare here is hyperbolic/informal — “eating me alive,” not literal.",
     "t": "F"
@@ -2468,6 +2622,7 @@
     "n": 77,
     "en": "How many can I eat?",
     "it": "Quanti ne posso mangiare?",
+    "au": "audio/db11cdc8568c99cb.mp3",
     "ex": "Quanti ne posso prendere?",
     "no": "“Ne” stands in for the noun already mentioned — don’t drop it or the sentence sounds incomplete.",
     "t": "E"
@@ -2476,6 +2631,7 @@
     "n": 78,
     "en": "I've got the rest / I'll cover the rest",
     "it": "Pago io il resto",
+    "au": "audio/73316f8e80a94fa5.mp3",
     "ex": "Al resto ci penso io",
     "no": "Both mean “I’ll take care of it” — pago io implies money specifically, ci penso io is more general.",
     "t": "E"
@@ -2484,6 +2640,7 @@
     "n": 79,
     "en": "I thought the same thing",
     "it": "Ho pensato la stessa cosa",
+    "au": "audio/6cd8d2f80781698b.mp3",
     "ex": "Proprio quello che pensavo",
     "no": "“Proprio quello che pensavo” is the more natural reaction in conversation than the literal version.",
     "t": "O"
@@ -2492,6 +2649,7 @@
     "n": 80,
     "en": "How heavy is it?",
     "it": "Quanto è pesante?",
+    "au": "audio/0b8cdf252d6447b6.mp3",
     "ex": "Quanto pesa?",
     "no": "“Quanto pesa” (lit. how much does it weigh) is just as common and a bit more casual.",
     "t": "A"
@@ -2500,6 +2658,7 @@
     "n": 81,
     "en": "How big is it?",
     "it": "Quanto è grande?",
+    "au": "audio/0dab0660e47f89be.mp3",
     "no": "“Grande” covers both size and age depending on context.",
     "t": "A"
    },
@@ -2507,6 +2666,7 @@
     "n": 82,
     "en": "How far is it?",
     "it": "Quanto è lontano?",
+    "au": "audio/0762cfcb44ec6e4a.mp3",
     "ex": "Quanto dista?",
     "no": "“Quanto dista” is more formal/precise — “quanto è lontano” is what you’d actually say.",
     "t": "A"
@@ -2515,6 +2675,7 @@
     "n": 83,
     "en": "I didn't imagine the park was so big",
     "it": "Non immaginavo quanto fosse grande il parco",
+    "au": "audio/ecf3b4a281cdab7d.mp3",
     "no": "“Quanto fosse” triggers the subjunctive because it follows a verb of thought/imagination.",
     "t": "F"
    },
@@ -2522,6 +2683,7 @@
     "n": 84,
     "en": "But it weighs a ton!",
     "it": "Ma pesa tanto!",
+    "au": "audio/3d0044dfaa7c3b77.mp3",
     "ex": "Ma quanto pesa!",
     "no": "“Ma quanto pesa!” is the more exclamatory native version — same idea, more emphasis.",
     "t": "F"
@@ -2530,6 +2692,7 @@
     "n": 85,
     "en": "I'll tell you all about it later, I have to finish this now",
     "it": "Poi ti racconto tutto quanto, adesso devo finire questo",
+    "au": "audio/9404a1c38554406e.mp3",
     "no": "“Tutto quanto” = “the whole thing” — adds emphasis over plain “tutto.”",
     "t": "T"
    },
@@ -2537,6 +2700,7 @@
     "n": 86,
     "en": "I'll tell you later about something that made me laugh",
     "it": "Poi ti racconto una cosa che mi ha fatto ridere",
+    "au": "audio/bc97a60537b5bd0d.mp3",
     "no": "“Poi ti racconto” is a stock conversational opener — use it to park a story for later.",
     "t": "T"
    },
@@ -2544,6 +2708,7 @@
     "n": 87,
     "en": "By the end of these next few weeks, I want to be able to speak naturally",
     "it": "Entro la fine di queste settimane voglio riuscire a parlare in modo naturale",
+    "au": "audio/bc30fa2e547e0d0c.mp3",
     "no": "“Riuscire a” = to manage to — implies real progress, stronger than just “potere.”",
     "t": "T"
    },
@@ -2551,6 +2716,7 @@
     "n": 88,
     "en": "I got it wrong before — the correct dates are October 1st to the 9th",
     "it": "Prima avevo sbagliato, le date giuste ora sono dal primo ottobre al nove",
+    "au": "audio/3ad132b53c9ac998.mp3",
     "ex": "Dal primo al nove ottobre",
     "no": "“Dal... al...” is the standard way to give a date range.",
     "t": "T"
@@ -2559,6 +2725,7 @@
     "n": 89,
     "en": "I didn't expect that from you",
     "it": "Non me l'aspettavo da te",
+    "au": "audio/1cde794eef61a921.mp3",
     "no": "“Aspettarsi” (to expect) is reflexive — “me l’aspettavo,” not “l’aspettavo.”",
     "t": "F"
    },
@@ -2566,6 +2733,7 @@
     "n": 90,
     "en": "Who would have expected that",
     "it": "Chi se lo aspettava",
+    "au": "audio/28390288d1b53d27.mp3",
     "no": "Same reflexive verb, third person — “se lo aspettava,” not “lo aspettava.”",
     "t": "F"
    }
@@ -2579,6 +2747,7 @@
     "n": 1,
     "en": "I did expect that, actually",
     "it": "Me l'aspettavo, infatti",
+    "au": "audio/843445148152efc2.mp3",
     "no": "“Infatti” here means “actually/indeed,” confirming a suspicion — like saying “I called it.”",
     "t": "F"
    },
@@ -2586,6 +2755,7 @@
     "n": 2,
     "en": "I just realized",
     "it": "Mi sono appena reso conto",
+    "au": "audio/d43e55aee0540b24.mp3",
     "ex": "Si è appena resa conto (if she realized)",
     "no": "“Rendersi conto” is reflexive and needs gender agreement in the past — reso (m) / resa (f).",
     "t": "O"
@@ -2594,6 +2764,7 @@
     "n": 3,
     "en": "I just got it / understood it",
     "it": "L'ho appena capito",
+    "au": "audio/4051f0cf7983343a.mp3",
     "no": "Simple non-reflexive past — contrast with “rendersi conto” above.",
     "t": "O"
    },
@@ -2601,6 +2772,7 @@
     "n": 4,
     "en": "I want to go biking",
     "it": "Voglio andare in bici",
+    "au": "audio/3693e203c34e24d8.mp3",
     "ex": "Voglio fare un giro in bici",
     "no": "“Fare un giro in bici” (go for a bike ride) sounds more like a leisurely outing.",
     "t": "D"
@@ -2609,6 +2781,7 @@
     "n": 5,
     "en": "To have crushed it (e.g. an exam)",
     "it": "Averlo polverizzato",
+    "au": "audio/bdbe6eac0d8748cd.mp3",
     "ex": "L'ho polverizzato all'esame.",
     "no": "“Polverizzare” (lit. to pulverize) is slang for totally crushing/destroying something.",
     "t": "F"
@@ -2617,6 +2790,7 @@
     "n": 6,
     "en": "Correct me",
     "it": "Correggimi",
+    "au": "audio/2dd1b937bbdc54fd.mp3",
     "ex": "Correggimi se sbaglio",
     "no": "Informal imperative of “correggere” — add “se sbaglio” to soften it into a common request.",
     "t": "A"
@@ -2625,6 +2799,7 @@
     "n": 7,
     "en": "We have to throw it away",
     "it": "Dobbiamo buttarlo",
+    "au": "audio/821fa5a4544f9a17.mp3",
     "ex": "Dobbiamo buttarlo via",
     "no": "“Buttare via” (throw away) is more explicit than plain “buttare.”",
     "t": "D"
@@ -2633,6 +2808,7 @@
     "n": 8,
     "en": "In everyday conversations",
     "it": "Nelle conversazioni quotidiane",
+    "au": "audio/4eeae8a6422e326e.mp3",
     "no": "“Quotidiano” = daily/everyday — think “day-by-day.”",
     "t": "O"
    },
@@ -2640,6 +2816,7 @@
     "n": 9,
     "en": "Sometimes people say you have a natural talent",
     "it": "A volte la gente dice che hai un talento naturale",
+    "au": "audio/0c0397f3722755b3.mp3",
     "no": "“La gente” is always singular — “la gente dice,” not “dicono.”",
     "t": "P"
    },
@@ -2647,6 +2824,7 @@
     "n": 10,
     "en": "Well, it didn't seem very easy to me",
     "it": "Beh non mi è sembrato molto facile",
+    "au": "audio/d6a1a1a6d9bfb469.mp3",
     "no": "“Sembrare” takes an indirect object — “mi è sembrato,” literally “it seemed to me.”",
     "t": "O"
    },
@@ -2654,6 +2832,7 @@
     "n": 11,
     "en": "I would really like to go to the beach",
     "it": "Mi piacerebbe molto andare al mare",
+    "au": "audio/375f237ac63b4bef.mp3",
     "no": "It's “andare al mare” (to the sea), not “andare il mare” — al = a + il.",
     "t": "T"
    },
@@ -2661,6 +2840,7 @@
     "n": 12,
     "en": "I did 100km on the bike",
     "it": "Ho fatto 100 km in bici",
+    "au": "audio/4d42c2c39e097c74.mp3",
     "no": "“In bici” = by bike — same construction as “in macchina,” “in treno.”",
     "t": "D"
    },
@@ -2668,6 +2848,7 @@
     "n": 13,
     "en": "Yesterday I went for a 100km bike ride",
     "it": "Ieri ho fatto un giro in bici di 100 km",
+    "au": "audio/4d899419c5b0cc03.mp3",
     "no": "“Un giro” = a ride/loop — sounds like a deliberate outing vs. the flatter statement above.",
     "t": "D"
    },
@@ -2675,6 +2856,7 @@
     "n": 14,
     "en": "I missed this",
     "it": "Mi è mancato questo",
+    "au": "audio/05c60d2a03109631.mp3",
     "no": "“Mancare” flips the subject — literally “this was missing to me.”",
     "t": "F"
    },
@@ -2682,6 +2864,7 @@
     "n": 15,
     "en": "Pistachio festival",
     "it": "Sagra del pistacchio",
+    "au": "audio/607fe81dc8637ef8.mp3",
     "no": "“Sagra” = a local food festival named after the star ingredient — common all over Italy.",
     "t": "E"
    },
@@ -2689,6 +2872,7 @@
     "n": 16,
     "en": "Don't forget me",
     "it": "Non mi dimenticare",
+    "au": "audio/c2ca0f1204b3f732.mp3",
     "ex": "Non dimenticarti di me",
     "no": "“Dimenticare” needs the full verb; the reflexive “non dimenticarti di me” is an equally common alternative.",
     "t": "P"
@@ -2697,6 +2881,7 @@
     "n": 17,
     "en": "It's like their personality",
     "it": "È come la loro personalità",
+    "au": "audio/dba6d46891f7327a.mp3",
     "no": "“Loro” (their) always goes with the article — “la loro personalità,” not just “loro personalità.”",
     "t": "P"
    },
@@ -2704,6 +2889,7 @@
     "n": 18,
     "en": "I want to give you some kisses",
     "it": "Voglio darti dei baci",
+    "au": "audio/28d00980da2b6d8f.mp3",
     "no": "“Dei baci” = some kisses — “dei” is the plural partitive article, like “some.”",
     "t": "P"
    },
@@ -2711,6 +2897,7 @@
     "n": 19,
     "en": "No big deal",
     "it": "Niente di che",
+    "au": "audio/e63bc53d553a7ad4.mp3",
     "ex": "Non è niente di che",
     "no": "Stock casual response to brush something off.",
     "t": "F"
@@ -2719,6 +2906,7 @@
     "n": 20,
     "en": "Both of them are fine",
     "it": "Tutte e due stanno bene",
+    "au": "audio/80573c01ac7fd238.mp3",
     "no": "It's “tutte e due” (both, feminine) — for mixed/masculine, “tutti e due.”",
     "t": "P"
    },
@@ -2726,6 +2914,7 @@
     "n": 21,
     "en": "You can't go wrong with a t-shirt",
     "it": "Non si sbaglia mai con una maglietta",
+    "au": "audio/a350df315a14f36f.mp3",
     "no": "Impersonal “si sbaglia” = “one is wrong” — reads more natural than a literal translation.",
     "t": "O"
    },
@@ -2733,12 +2922,14 @@
     "n": 22,
     "en": "What's the weather like?",
     "it": "Che tempo fa?",
+    "au": "audio/88f24c4ea35d54be.mp3",
     "t": "A"
    },
    {
     "n": 23,
     "en": "What was the weather like yesterday?",
     "it": "Che tempo faceva ieri?",
+    "au": "audio/33c66f9ba6ef4d25.mp3",
     "no": "Imperfect tense (faceva) because it describes an ongoing state in the past.",
     "t": "A"
    },
@@ -2746,6 +2937,7 @@
     "n": 24,
     "en": "What will the weather be like tomorrow?",
     "it": "Che tempo farà domani?",
+    "au": "audio/fb4b8ee64dbd2c7a.mp3",
     "no": "Future tense (farà) — same “fare” verb across all three weather questions.",
     "t": "A"
    },
@@ -2753,6 +2945,7 @@
     "n": 25,
     "en": "If you want, we're free now",
     "it": "Se vuoi ci siamo adesso",
+    "au": "audio/4f290cad907608a7.mp3",
     "no": "“Ci siamo” here means “we're around/available,” not literally “we are here.”",
     "t": "T"
    },
@@ -2760,6 +2953,7 @@
     "n": 26,
     "en": "What's the plan?",
     "it": "Qual è il piano?",
+    "au": "audio/120e9f867b40158d.mp3",
     "no": "“Qual” drops the final “e” before “è” — never write “quale è.”",
     "t": "T"
    },
@@ -2767,6 +2961,7 @@
     "n": 27,
     "en": "Something like that",
     "it": "Una cosa del genere",
+    "au": "audio/1bf3d34d8061e92b.mp3",
     "ex": "Una cosa così",
     "no": "“Una cosa così” is the more casual, everyday version of the same idea.",
     "t": "O"
@@ -2775,6 +2970,7 @@
     "n": 28,
     "en": "Can we have some water?",
     "it": "Possiamo avere dell'acqua?",
+    "au": "audio/98284ae3f384c42a.mp3",
     "ex": "Ci porti dell'acqua?",
     "no": "“Dell'acqua” = some water, the partitive “di + la.”",
     "t": "E"
@@ -2783,6 +2979,7 @@
     "n": 29,
     "en": "Let's go before it gets dark",
     "it": "Andiamo prima che faccia buio",
+    "au": "audio/42bb1db451d671bf.mp3",
     "no": "“Prima che” always triggers the subjunctive — “faccia,” not “fa.”",
     "t": "T"
    },
@@ -2790,6 +2987,7 @@
     "n": 30,
     "en": "I would have bought it because my girlfriend wanted one",
     "it": "L'avrei comprato perché la mia ragazza ne voleva uno",
+    "au": "audio/c803f74e198e31d0.mp3",
     "no": "“Ne voleva uno” = “wanted one (of them)” — “ne” replaces the noun already mentioned.",
     "t": "P"
    },
@@ -2805,6 +3003,7 @@
     "n": 32,
     "en": "I wish you were here",
     "it": "Vorrei tanto che tu fossi qui.",
+    "au": "audio/1daaec3e65fa5c20.mp3",
     "ex": "Mi sarebbe piaciuto che tu fossi qui (I'd have liked you to be here)",
     "no": "Both trigger the subjunctive after “che” — “vorrei tanto” is the punchier, more common way to say it.",
     "t": "P"
@@ -2813,6 +3012,7 @@
     "n": 33,
     "en": "Would you have liked to be here?",
     "it": "Ti sarebbe piaciuto essere qui?",
+    "au": "audio/7a97e505585aa4cd.mp3",
     "no": "Past conditional of “piacere” — plain infinitive here since the subject doesn't change.",
     "t": "P"
    },
@@ -2820,6 +3020,7 @@
     "n": 34,
     "en": "Would you have liked to listen?",
     "it": "Ti sarebbe piaciuto ascoltare?",
+    "au": "audio/4f47e6fc91942fc9.mp3",
     "ex": "Avresti voluto ascoltare",
     "no": "“Sarebbe piaciuto” is a notch more polite/soft than “avresti voluto” (you would have wanted).",
     "t": "A"
@@ -2828,6 +3029,7 @@
     "n": 35,
     "en": "Would you like to listen?",
     "it": "Ti piacerebbe ascoltare?",
+    "au": "audio/e39d92ef0fa4dd4d.mp3",
     "ex": "Vorresti ascoltare",
     "no": "Present conditional versions of the pair above — same soft/direct contrast, just not about the past.",
     "t": "A"
@@ -2836,6 +3038,7 @@
     "n": 36,
     "en": "Could you pass me the salt? (casual)",
     "it": "Mi passi il sale?",
+    "au": "audio/0df7e1c16c2a020d.mp3",
     "no": "Present tense used as a casual request among friends/family — no need for the conditional.",
     "t": "E"
    },
@@ -2843,6 +3046,7 @@
     "n": 37,
     "en": "Could you please pass me the salt? (formal)",
     "it": "Mi potrebbe passare il sale, per favore?",
+    "au": "audio/b15be93c41d9996f.mp3",
     "no": "Formal “Lei” conditional — use with strangers, waitstaff, elders.",
     "t": "E"
    },
@@ -2850,6 +3054,7 @@
     "n": 38,
     "en": "Pass me the salt",
     "it": "Passami il sale",
+    "au": "audio/551b0704f3527d3f.mp3",
     "no": "Direct imperative — most casual of the three, fine with close friends/family.",
     "t": "E"
    },
@@ -2857,6 +3062,7 @@
     "n": 39,
     "en": "Can you open the door for me? (casual)",
     "it": "Mi apri la porta?",
+    "au": "audio/8328a46a0a52db18.mp3",
     "no": "Same casual-present-as-request pattern as the salt example.",
     "t": "A"
    },
@@ -2864,6 +3070,7 @@
     "n": 40,
     "en": "Could you please open the door for me? (formal)",
     "it": "Mi potrebbe aprire la porta, per favore?",
+    "au": "audio/3855c38876c427cb.mp3",
     "no": "Formal register pair to the casual door request.",
     "t": "A"
    },
@@ -2871,6 +3078,7 @@
     "n": 41,
     "en": "Water bottle",
     "it": "Borraccia",
+    "au": "audio/0e4100a4225773a6.mp3",
     "no": "Specifically the reusable kind (metal/plastic) — “bottiglia” is for a disposable bottle.",
     "t": "D"
    },
@@ -2878,6 +3086,7 @@
     "n": 42,
     "en": "After that",
     "it": "Dopo di che",
+    "au": "audio/557b8f258e71a86a.mp3",
     "no": "Common connector to link two parts of a story — “e dopo di che...”",
     "t": "T"
    },
@@ -2885,6 +3094,7 @@
     "n": 43,
     "en": "What do you say — of course not",
     "it": "Che dici, certo che no",
+    "au": "audio/6e81c500febc5dbf.mp3",
     "no": "“Che dici” here is rhetorical, not really asking an opinion — more like “come on.”",
     "t": "O"
    },
@@ -2892,6 +3102,7 @@
     "n": 44,
     "en": "Could I have a glass of water?",
     "it": "Potrei avere un bicchiere d'acqua?",
+    "au": "audio/feb898e8e2e4fb85.mp3",
     "no": "“Potrei” (could I) is softer/politer than “posso” (can I) — good default for restaurant requests.",
     "t": "E"
    },
@@ -2899,6 +3110,7 @@
     "n": 45,
     "en": "Excuse me, could I sit here? (formal)",
     "it": "Mi scusi, potrei sedermi qui?",
+    "au": "audio/dbaa852a05fb82aa.mp3",
     "no": "“Mi scusi” is the formal “excuse me” (Lei form) — “scusa” would be informal.",
     "t": "A"
    },
@@ -2906,6 +3118,7 @@
     "n": 46,
     "en": "What an awful thing",
     "it": "Che brutta cosa",
+    "au": "audio/7c7310d54c17b3aa.mp3",
     "no": "Common sympathetic reaction to bad news, not angry.",
     "t": "F"
    },
@@ -2913,6 +3126,7 @@
     "n": 47,
     "en": "Let me do it",
     "it": "Lasciami fare",
+    "au": "audio/eb11d77f27ca15ea.mp3",
     "no": "“Lasciare” + infinitive = “let (someone) do something” — pronoun attaches to the imperative.",
     "t": "A"
    },
@@ -2920,6 +3134,7 @@
     "n": 48,
     "en": "Just a little something (small gift/thought)",
     "it": "Ti ho preso un pensierino.",
+    "au": "audio/fcb9fa5b38d9649b.mp3",
     "no": "Diminutive of “pensiero” (thought) — a small, no-big-deal gift, often said while handing it over.",
     "t": "P"
    },
@@ -2927,6 +3142,7 @@
     "n": 49,
     "en": "You know what we should do",
     "it": "Sai cosa dovremmo fare",
+    "au": "audio/25d3ee3ebee37b2b.mp3",
     "no": "“Dovremmo” (conditional of dovere) is softer than “dobbiamo” — more like “we ought to.”",
     "t": "T"
    },
@@ -2934,6 +3150,7 @@
     "n": 50,
     "en": "When does it leave?",
     "it": "A che ora parte?",
+    "au": "audio/e2e7b2f3c1adbb8e.mp3",
     "ex": "Quando parte?",
     "no": "“Da quando” literally asks “starting when” — for just the departure time, “a che ora parte” is more direct.",
     "t": "T"
@@ -2942,12 +3159,14 @@
     "n": 51,
     "en": "Of course I can",
     "it": "Certo che posso",
+    "au": "audio/db60d2190a6421cc.mp3",
     "t": "O"
    },
    {
     "n": 52,
     "en": "Who's missing?",
     "it": "Chi manca?",
+    "au": "audio/0204ec4d1ca84ff4.mp3",
     "no": "“Mancare” (to be missing/lacking) — same verb family as “mi è mancato” (I missed it).",
     "t": "A"
    },
@@ -2955,6 +3174,7 @@
     "n": 53,
     "en": "Do you know her?",
     "it": "La conosci?",
+    "au": "audio/b19ccbffb4f4ab19.mp3",
     "no": "Object pronouns go before the conjugated verb — “la conosci,” not after.",
     "t": "P"
    },
@@ -2962,6 +3182,7 @@
     "n": 54,
     "en": "About six months ago",
     "it": "Circa sei mesi fa",
+    "au": "audio/f8484bb83c6f8a10.mp3",
     "no": "Watch the spelling — “mesi” (months), not “messi.”",
     "t": "T"
    },
@@ -2969,6 +3190,7 @@
     "n": 55,
     "en": "Sorry, I heard you wrong",
     "it": "Scusa ti ho sentito male",
+    "au": "audio/677facc123455d72.mp3",
     "ex": "Scusa, non ho capito bene",
     "no": "“Sentito male” = heard badly/wrong, not “felt bad” — context makes it about hearing.",
     "t": "A"
@@ -2977,6 +3199,7 @@
     "n": 56,
     "en": "One very last question",
     "it": "Ultimissima domanda",
+    "au": "audio/6cc395a3f3736c2d.mp3",
     "no": "“Ultimissima” is the superlative of “ultima” — “the very last.”",
     "t": "A"
    },
@@ -2984,18 +3207,21 @@
     "n": 57,
     "en": "To remove",
     "it": "Rimuovere",
+    "au": "audio/0c38f250753c6c19.mp3",
     "t": "D"
    },
    {
     "n": 58,
     "en": "To receive",
     "it": "Ricevere",
+    "au": "audio/54a5511345a2f31e.mp3",
     "t": "D"
    },
    {
     "n": 59,
     "en": "This happened before we met",
     "it": "Questo è successo prima che ci incontrassimo",
+    "au": "audio/263df63c2c4b7d7e.mp3",
     "no": "“Prima che” + subjunctive again — “incontrassimo,” not “incontrammo.”",
     "t": "P"
    },
@@ -3003,6 +3229,7 @@
     "n": 60,
     "en": "There's a ton of rain / it's raining a lot",
     "it": "C'è un sacco di pioggia",
+    "au": "audio/389b6219493c592a.mp3",
     "ex": "Piove un sacco",
     "no": "“Piove un sacco” is the more natural, verb-based way to say the same thing.",
     "t": "D"
@@ -3011,6 +3238,7 @@
     "n": 61,
     "en": "You didn't let me finish",
     "it": "Non mi hai lasciato finire",
+    "au": "audio/5c6a307dd54da6dd.mp3",
     "ex": "Non mi hai fatto finire",
     "no": "Lasciare + infinitive = to let someone do something. In the past it's essere-free: “hai lasciato” + bare infinitive.",
     "t": "F"
@@ -3019,6 +3247,7 @@
     "n": 62,
     "en": "He/she didn't let me pay",
     "it": "Non mi ha lasciato pagare",
+    "au": "audio/90fa950f0329a979.mp3",
     "no": "Same lasciare + infinitive pattern — the pronoun “mi” sits before the verb.",
     "t": "E"
    },
@@ -3026,6 +3255,7 @@
     "n": 63,
     "en": "They let me in",
     "it": "Mi hanno lasciato entrare",
+    "au": "audio/5931d3bba9d12a4f.mp3",
     "ex": "Mi hanno fatto entrare",
     "no": "“Lasciare entrare” = to let in — a super common fixed pairing you'll hear at doors and gates.",
     "t": "D"
@@ -3034,6 +3264,7 @@
     "n": 64,
     "en": "You never let me decide",
     "it": "Non mi lasci mai decidere",
+    "au": "audio/b1826ad3fe8ab4b8.mp3",
     "no": "“Mai” slots between the verb and the infinitive — “non mi lasci mai...” wraps the negative.",
     "t": "F"
    },
@@ -3041,6 +3272,7 @@
     "n": 65,
     "en": "You don't let me do anything",
     "it": "Non mi lasci fare niente",
+    "au": "audio/6024f07da13fba55.mp3",
     "no": "Italian needs the double negative — “non... niente,” never just “niente” after the verb.",
     "t": "F"
    },
@@ -3048,6 +3280,7 @@
     "n": 66,
     "en": "Why won't you let me do it?",
     "it": "Perché non mi lasci farlo?",
+    "au": "audio/522d3007b4e08510.mp3",
     "no": "The object pronoun attaches to the infinitive — “far + lo” = “farlo,” not “lo fare.”",
     "t": "F"
    },
@@ -3055,6 +3288,7 @@
     "n": 67,
     "en": "He/she won't let me do it",
     "it": "Non me lo fa fare.",
+    "au": "audio/5f00d196b09aee1b.mp3",
     "ex": "Non mi fa fare niente",
     "no": "“Fare” + infinitive is the causative — literally “doesn't make me do,” used for “won't let me.”",
     "t": "F"
@@ -3063,6 +3297,7 @@
     "n": 68,
     "en": "The light won't let me sleep",
     "it": "La luce non mi fa dormire",
+    "au": "audio/70accfac70184950.mp3",
     "no": "It's “la luce” (feminine singular), not “le luce” — and “fare” again = won't let me sleep.",
     "t": "D"
    },
@@ -3070,6 +3305,7 @@
     "n": 69,
     "en": "They let us go out",
     "it": "Ci hanno permesso di uscire",
+    "au": "audio/55b36f34064e0307.mp3",
     "no": "Permettere always takes “di” before the infinitive — “permesso DI uscire.”",
     "t": "D"
    },
@@ -3077,6 +3313,7 @@
     "n": 70,
     "en": "The owner let me use the garage",
     "it": "Il proprietario mi ha permesso di usare il garage",
+    "au": "audio/0a1082589e261c00.mp3",
     "no": "Permettere needs an indirect object (mi/ti/gli) — “mi ha permesso di...” = allowed me to.",
     "t": "D"
    },
@@ -3084,6 +3321,7 @@
     "n": 71,
     "en": "They didn't allow me to enter",
     "it": "Non mi hanno permesso di entrare",
+    "au": "audio/a2eeab32ba07998c.mp3",
     "no": "Same permettere + di pattern, negated — contrast with “lasciare entrare” which drops the “di.”",
     "t": "D"
    },
@@ -3091,6 +3329,7 @@
     "n": 72,
     "en": "I'll let you go out",
     "it": "Ti permetto di uscire",
+    "au": "audio/5723ea46d9c5f697.mp3",
     "no": "Present tense of permettere — still “di” + infinitive, just a different subject.",
     "t": "P"
    },
@@ -3098,6 +3337,7 @@
     "n": 73,
     "en": "I'm not allowed to anymore",
     "it": "Non mi è più permesso",
+    "au": "audio/d7a9c1f3b46c7f82.mp3",
     "ex": "Non mi è più consentito",
     "no": "Impersonal “è permesso” = it's allowed; “più” with “non” = not anymore.",
     "t": "D"
@@ -3106,6 +3346,7 @@
     "n": 74,
     "en": "I can't buy it anymore",
     "it": "Non posso più comprarlo",
+    "au": "audio/62b16928fad6f082.mp3",
     "no": "It's “comprarlo” (comprare + lo), not “compralo”; “non... più” = not anymore.",
     "t": "D"
    },
@@ -3113,6 +3354,7 @@
     "n": 75,
     "en": "Problem solved",
     "it": "Problema risolto",
+    "au": "audio/968cb397cdd4fdff.mp3",
     "ex": "Problema superato",
     "no": "Risolto = solved/resolved; superato = gotten past a problem.",
     "t": "O"
@@ -3121,6 +3363,7 @@
     "n": 76,
     "en": "A little piece of advice",
     "it": "Un piccolo consiglio",
+    "au": "audio/6bc4dba5e2984dbb.mp3",
     "ex": "Un consiglio spassionato",
     "no": "Piccolo softens it — makes the advice feel low-pressure, not preachy.",
     "t": "O"
@@ -3129,6 +3372,7 @@
     "n": 77,
     "en": "If I'm not mistaken... yes",
     "it": "Se non sbaglio... sì",
+    "au": "audio/fb9b9589a64f58f3.mp3",
     "ex": "Se ricordo bene... sì",
     "no": "Corrected 'se no sbaglio' to 'se non sbaglio' — sbagliare always needs 'non', not 'no'.",
     "t": "O"
@@ -3137,6 +3381,7 @@
     "n": 78,
     "en": "Pass through the park (imperative) / go through the park (common)",
     "it": "Passa attraverso il parco / Passa per il parco",
+    "au": "audio/b9c3a2cc8ad2e02b.mp3",
     "ex": "Attraversa il parco",
     "no": "Per is the everyday choice; attraverso sounds a touch more formal/literal.",
     "t": "D"
@@ -3145,6 +3390,7 @@
     "n": 79,
     "en": "I went through the park (most common) / more literal variant",
     "it": "Sono passato per il parco / Sono passato attraverso il parco",
+    "au": "audio/73578263fab6aea7.mp3",
     "ex": "Ho attraversato il parco",
     "no": "Per is what you would actually say; attraverso emphasizes going from one side to the other.",
     "t": "D"
@@ -3153,6 +3399,7 @@
     "n": 80,
     "en": "Let's go for a walk",
     "it": "Facciamo una camminata",
+    "au": "audio/d39d1aed7d42859a.mp3",
     "ex": "Andiamo a fare due passi",
     "no": "Both natural — camminata suggests a proper walk, due passi a short stroll.",
     "t": "T"
@@ -3161,6 +3408,7 @@
     "n": 81,
     "en": "I'm afraid it might break",
     "it": "Ho paura che si rompa.",
+    "au": "audio/5950e1afe0ea7b6f.mp3",
     "ex": "Avevo paura che si rompesse (I was afraid it would break)",
     "no": "Imperfect subjunctive (rompesse) matches a past-tense fear; potesse rompere is the more analytical alternative.",
     "t": "F"
@@ -3169,6 +3417,7 @@
     "n": 82,
     "en": "It's so hot",
     "it": "Che caldo che c'è",
+    "au": "audio/a7ed347ccb428155.mp3",
     "ex": "Che caldo!",
     "no": "\"Che X che c'è\" is a common exclamatory pattern — not literal, just intensifies.",
     "t": "D"
@@ -3177,6 +3426,7 @@
     "n": 83,
     "en": "I fed it / them",
     "it": "Gli ho dato da mangiare.",
+    "au": "audio/13c745805e992aea.mp3",
     "ex": "L'ho sfamato",
     "no": "Dare da mangiare is the standard phrase for feeding an animal or person.",
     "t": "D"
@@ -3185,6 +3435,7 @@
     "n": 84,
     "en": "Make sure to lock the door.",
     "it": "Assicurati di chiudere la porta a chiave.",
+    "au": "audio/ac14b480617a180b.mp3",
     "ex": "Ricordati di chiudere a chiave.",
     "no": "Chiudere a chiave = to lock (with a key); assicurarsi di + infinitive = make sure to.",
     "t": "D"
@@ -3193,6 +3444,7 @@
     "n": 85,
     "en": "How dare you?",
     "it": "Come ti permetti?",
+    "au": "audio/98c7e8ee3a956d30.mp3",
     "ex": "Ma chi ti credi di essere?",
     "no": "Permettersi here = to take the liberty — used almost exclusively in this indignant expression.",
     "t": "F"
@@ -3201,6 +3453,7 @@
     "n": 86,
     "en": "I want to lie down.",
     "it": "Voglio sdraiarmi.",
+    "au": "audio/9d74e3cc9b37e2a6.mp3",
     "ex": "Mi voglio stendere.",
     "no": "Sdraiarsi and stendersi are interchangeable for lying down.",
     "t": "D"
@@ -3209,6 +3462,7 @@
     "n": 87,
     "en": "The heat makes me want to lie down. The heat makes me sleepy.",
     "it": "Il caldo mi fa venire voglia di sdraiarmi. Il caldo mi fa venire sonno.",
+    "au": "audio/c151f5ae2492a48d.mp3",
     "ex": "Con questo caldo mi viene solo sonno.",
     "no": "Fare venire voglia/sonno = \"make [someone] feel like/sleepy\" — a very common causative pattern.",
     "t": "D"
@@ -3217,6 +3471,7 @@
     "n": 88,
     "en": "Let's lie down",
     "it": "Sdraiamoci",
+    "au": "audio/cfedd8bf780463c3.mp3",
     "ex": "Stendiamoci",
     "no": "-iamo ending on a reflexive verb = \"let's\" for a group action.",
     "t": "T"
@@ -3225,6 +3480,7 @@
     "n": 89,
     "en": "One can breathe a little",
     "it": "Un pochino si respira",
+    "au": "audio/db48698d8f2e3c4c.mp3",
     "ex": "Si respira un attimo",
     "no": "Corrected from 'si respir' — impersonal si + respirare, describes relief/breathing room.",
     "t": "D"
@@ -3233,6 +3489,7 @@
     "n": 90,
     "en": "I'll try to do a bit without overdoing it",
     "it": "Provo a fare un po' senza esagerare",
+    "au": "audio/8944e358f724f76f.mp3",
     "ex": "Cerco di non strafare",
     "no": "Corrected — provare needs 'a' before an infinitive, and it's esagerare not esaggerare.",
     "t": "D"
@@ -3247,6 +3504,7 @@
     "n": 1,
     "en": "I feel like crying / it makes me feel like crying / it makes me hungry",
     "it": "Mi viene da piangere / Mi fa venire da piangere / Mi fa venire fame",
+    "au": "audio/fb6eec2492ec23cf.mp3",
     "no": "Venire da + infinitive = \"feel like doing\" — one of the most useful causative constructions in Italian.",
     "t": "F"
    },
@@ -3254,6 +3512,7 @@
     "n": 2,
     "en": "Let's see first, worst case we'll ask for directions along the way",
     "it": "Prima vediamo, al massimo chiediamo strada facendo",
+    "au": "audio/8925975df815a2b6.mp3",
     "ex": "Vediamo strada facendo",
     "no": "\"Strada facendo\" = \"along the way\" — handy idiom, literally \"the road doing.\"",
     "t": "T"
@@ -3262,6 +3521,7 @@
     "n": 3,
     "en": "it happens to the best",
     "it": "Capita anche ai migliori.",
+    "au": "audio/94f44a022c78094d.mp3",
     "ex": "Capita",
     "no": "Succedere and capitare are interchangeable for \"to happen.\"",
     "t": "O"
@@ -3270,6 +3530,7 @@
     "n": 4,
     "en": "there were a lot of them",
     "it": "ce ne sono stati molti",
+    "au": "audio/bdd089f250c90fc5.mp3",
     "ex": "ce n'erano tanti",
     "no": "Ne stands in for \"of them\" — don't drop it, the sentence sounds incomplete without it.",
     "t": "D"
@@ -3278,6 +3539,7 @@
     "n": 5,
     "en": "there are so many of them",
     "it": "ce ne sono tantissimi",
+    "au": "audio/17053c73cc1480e1.mp3",
     "ex": "ce n'è un sacco",
     "no": "Tantissimi is the superlative of tanti — \"so many,\" stronger emphasis.",
     "t": "D"
@@ -3286,6 +3548,7 @@
     "n": 6,
     "en": "Everything OK? In good shape?",
     "it": "Tutto a posto? In forma?",
+    "au": "audio/d2f96e4fcd43b7f1.mp3",
     "ex": "Tutto bene? Come stai?",
     "no": "Corrected 'apposto' to 'a posto' — two separate words.",
     "t": "P"
@@ -3294,6 +3557,7 @@
     "n": 7,
     "en": "Maximum result with minimum effort",
     "it": "Il massimo risultato con il minimo sforzo",
+    "au": "audio/b90dd2595627d56f.mp3",
     "ex": "Il massimo con il minimo sforzo",
     "no": "Corrected 'resultati' to 'risultato' and added the articles — Italian needs 'il' before massimo/minimo here.",
     "t": "O"
@@ -3302,6 +3566,7 @@
     "n": 8,
     "en": "It's disconnected / off",
     "it": "È staccata",
+    "au": "audio/49c91dacf89a1157.mp3",
     "ex": "È spenta (if referring to a device)",
     "no": "Corrected 'E stacata' — needs the accent (È) and double 'c' (staccata).",
     "t": "D"
@@ -3310,6 +3575,7 @@
     "n": 9,
     "en": "she / it was confused",
     "it": "era confusa",
+    "au": "audio/2f4d450c0ba60114.mp3",
     "ex": "era disorientata",
     "no": "Confusa agrees in gender/number with the subject — confuso if referring to a male/masculine noun.",
     "t": "F"
@@ -3318,6 +3584,7 @@
     "n": 10,
     "en": "He/she didn't let you (plural) do it",
     "it": "Non ve lo ha permesso",
+    "au": "audio/47e2931aca5235ba.mp3",
     "ex": "Non ve l'ha concesso",
     "no": "\"Ve lo\" = double clitic, indirect (to you-plural) + direct (it) object.",
     "t": "P"
@@ -3326,6 +3593,7 @@
     "n": 11,
     "en": "they had her bicycle stolen",
     "it": "le hanno rubato la bicicletta",
+    "au": "audio/1df70e17bdd3509c.mp3",
     "ex": "le è stata rubata la bicicletta",
     "no": "Indirect object \"le\" (to her) + rubare — the standard way to say something was stolen from someone.",
     "t": "D"
@@ -3334,6 +3602,7 @@
     "n": 12,
     "en": "I should do it as soon as possible",
     "it": "Dovrei farlo il prima possibile",
+    "au": "audio/d6c9865de15ef607.mp3",
     "ex": "Dovrei farlo al più presto",
     "no": "\"Il prima possibile\" and \"al più presto\" are interchangeable for ASAP.",
     "t": "T"
@@ -3342,6 +3611,7 @@
     "n": 13,
     "en": "You think so? / Do you think so?",
     "it": "Ti pare?",
+    "au": "audio/ee369464f551cf5b.mp3",
     "ex": "Dici?",
     "no": "Ti pare (lit. \"does it seem so to you\") is a quick, skeptical way to question something.",
     "t": "O"
@@ -3350,6 +3620,7 @@
     "n": 14,
     "en": "I want a snack",
     "it": "Voglio la merenda",
+    "au": "audio/bd644a0d441ad806.mp3",
     "ex": "Ho voglia di uno spuntino",
     "no": "Merenda specifically means an afternoon snack — a cultural staple, not just any snack.",
     "t": "E"
@@ -3358,6 +3629,7 @@
     "n": 15,
     "en": "as soon as possible (or once possible); as much as possible — I try to save as much as possible",
     "it": "il prima possibile (o appena possibile); il più possibile — Cerco di risparmiare il più possibile",
+    "au": "audio/5d33b185e67a323c.mp3",
     "ex": "Cerco di risparmiare quanto più posso",
     "no": "Don't confuse \"il prima possibile\" (as soon as) with \"il più possibile\" (as much as) — easy to mix up.",
     "t": "T"
@@ -3366,6 +3638,7 @@
     "n": 16,
     "en": "I would never allow myself (to do that)",
     "it": "Non mi permetterei mai",
+    "au": "audio/b56e1f3202eb1517.mp3",
     "ex": "Non oserei mai",
     "no": "Permettersi in the conditional = \"would allow oneself\" — used for things you consider beneath/inappropriate for you.",
     "t": "O"
@@ -3374,6 +3647,7 @@
     "n": 17,
     "en": "You’re often in a bad mood",
     "it": "Sei spesso di cattivo umore",
+    "au": "audio/d176f4dd23fefcee.mp3",
     "ex": "Sei sempre di malumore",
     "no": "\"Di cattivo umore\" = in a bad mood; pairs with \"di buon umore\" for good mood.",
     "t": "F"
@@ -3382,6 +3656,7 @@
     "n": 18,
     "en": "How did you find out?",
     "it": "Come hai fatto a saperlo?",
+    "au": "audio/eadfb5d386b37d27.mp3",
     "ex": "Come l’hai saputo?",
     "no": "Corrected — missing \"a\" before the infinitive; \"fare a + inf\" = to manage to do something.",
     "t": "A"
@@ -3390,6 +3665,7 @@
     "n": 19,
     "en": "Actually, it’s better this way",
     "it": "In fondo meglio così",
+    "au": "audio/a3d810578bc61bc0.mp3",
     "ex": "Tutto sommato è meglio così",
     "no": "\"In fondo\" = deep down/actually — fixed idiom, no productive slot to vary.",
     "t": "O"
@@ -3398,6 +3674,7 @@
     "n": 20,
     "en": "Twice in a row",
     "it": "Due volte di fila",
+    "au": "audio/b4cdf7217d518169.mp3",
     "ex": "Due volte consecutive",
     "no": "Corrected — \"volta\" pluralizes after \"due\": \"due volte\", not \"due volta\".",
     "t": "D"
@@ -3406,6 +3683,7 @@
     "n": 21,
     "en": "I messed up — I think you’re screwed",
     "it": "Ho fatto una minchiata, mi sembra che tu sia fregato",
+    "au": "audio/e00a7f656ee3f962.mp3",
     "no": "Corrected \"minciata\"→\"minchiata\" (informal/slangy for blunder). FLAG: subject check — \"tu\" (you're screwed) reads oddly if it was your mistake; did you mean \"io\" (I'm screwed)?",
     "t": "F"
    },
@@ -3413,6 +3691,7 @@
     "n": 22,
     "en": "Will you get me one?",
     "it": "Me ne fai una?",
+    "au": "audio/64281d8190920507.mp3",
     "ex": "Me la fai una foto?",
     "no": "“Ne” stands in for something already understood — a photo, a coffee, whatever came up before this line. Already natural, no correction needed.",
     "t": "A"
@@ -3421,6 +3700,7 @@
     "n": 23,
     "en": "Let’s hope for the best.",
     "it": "Speriamo bene.",
+    "au": "audio/b00b2a1589be2efb.mp3",
     "ex": "Speriamo che vada per il meglio.",
     "no": "“Speriamo per il meglio” is a literal calque of the English — Italians just say “speriamo bene” instead.",
     "t": "F"
@@ -3429,6 +3709,7 @@
     "n": 24,
     "en": "As for me, I’m asking you...",
     "it": "Io invece ti chiedo...",
+    "au": "audio/4c5f2a2091ed1782.mp3",
     "ex": "Io invece volevo chiederti...",
     "no": "“Invece” contrasts with something someone else just said — natural as an opener, left as a fragment on purpose.",
     "t": "A"
@@ -3437,6 +3718,7 @@
     "n": 25,
     "en": "I had no doubt about it.",
     "it": "Non ne avevo dubbi.",
+    "au": "audio/6d0c10aaf2f9faf5.mp3",
     "ex": "Non avevo dubbi.",
     "no": "Corrected “non l’avevo dubbi” — dubbi is plural, so it needs “ne” (about it), not the singular “lo.”",
     "t": "O"
@@ -3445,6 +3727,7 @@
     "n": 26,
     "en": "It was insanely hot.",
     "it": "Faceva un caldo assurdo.",
+    "au": "audio/2b59ac21af472c09.mp3",
     "ex": "Faceva un caldo pazzesco.",
     "no": "Corrected “faceva calda assurda” — impersonal weather always uses “un caldo/freddo” (masculine noun), so the adjective has to agree: assurdo, not assurda.",
     "t": "D"
@@ -3453,6 +3736,7 @@
     "n": 27,
     "en": "You can’t throw away the best part.",
     "it": "La parte migliore non si può buttare via.",
+    "au": "audio/6f0d236c5a54fddc.mp3",
     "ex": "La parte più buona non si butta.",
     "no": "“Migliore” reads more natural than “più buona” for “best”; “buttare via” (throw away) is the fuller everyday phrasing.",
     "t": "E"
@@ -3461,6 +3745,7 @@
     "n": 28,
     "en": "Start unloading the bike.",
     "it": "Inizia a scaricare la bici.",
+    "au": "audio/27d558d67eaff82e.mp3",
     "ex": "Comincia a scaricare la bici.",
     "no": "Corrected — “iniziare” always needs “a” before an infinitive.",
     "t": "D"
@@ -3469,6 +3754,7 @@
     "n": 29,
     "en": "From now on, you’re allowed to have one friend.",
     "it": "D’ora in poi ti è permesso avere un amico.",
+    "au": "audio/1d85b65c6c7b2eca.mp3",
     "ex": "Da ora in poi puoi avere un amico.",
     "no": "“D’ora in poi” and “da ora in poi” are interchangeable for “from now on.”",
     "t": "P"
@@ -3477,6 +3763,7 @@
     "n": 30,
     "en": "From now on, you can’t have more than one friend with the same name.",
     "it": "Da ora in poi non puoi avere più di un’amica con lo stesso nome.",
+    "au": "audio/fc540d8f6567ce70.mp3",
     "no": "Added the accent — “piu” → “più.”",
     "t": "P"
    },
@@ -3484,6 +3771,7 @@
     "n": 31,
     "en": "Same for me, that works perfectly.",
     "it": "Per me uguale, per me va benissimo.",
+    "au": "audio/c38ac561c4dfe4dd.mp3",
     "ex": "Per me va bene, indifferente.",
     "no": "“Per me va bene/benissimo” is the everyday way to say something works for you.",
     "t": "O"
@@ -3492,6 +3780,7 @@
     "n": 32,
     "en": "Would a place like this work for you all?",
     "it": "Un posto così vi andrebbe?",
+    "au": "audio/e2507d9bb7a87ce3.mp3",
     "ex": "Vi andrebbe un posto così?",
     "no": "“Andare” in the conditional + an indirect pronoun (vi/ti) is the go-to way to float a suggestion.",
     "t": "T"
@@ -3500,6 +3789,7 @@
     "n": 33,
     "en": "Jordan’s dreams came true.",
     "it": "I sogni di Jordan si sono realizzati.",
+    "au": "audio/949c5181e4e04220.mp3",
     "no": "Flagging this one — guessed you meant “Jordan’s dreams came true,” fixed the spelling (realisato → realizzato) and swapped “da” → “di” for possession. If you meant something else, tell me and I’ll redo it.",
     "t": "F"
    },
@@ -3507,6 +3797,7 @@
     "n": 34,
     "en": "Before now.",
     "it": "Prima d’ora.",
+    "au": "audio/7e54077ec81a5a6d.mp3",
     "ex": "Fino ad ora.",
     "no": "Corrected the spacing — “prima dora” → “prima d’ora” (the apostrophe elides “di” + “ora”).",
     "t": "T"
@@ -3515,6 +3806,7 @@
     "n": 35,
     "en": "As regards...",
     "it": "Per quanto riguarda...",
+    "au": "audio/732019631cc04a12.mp3",
     "ex": "Per quel che riguarda...",
     "no": "Stock connector for introducing a topic — goes straight into a noun, no extra preposition needed after “riguarda.”",
     "t": "O"
@@ -3523,6 +3815,7 @@
     "n": 36,
     "en": "I don’t feel comfortable.",
     "it": "Non mi sento a mio agio.",
+    "au": "audio/da533b03d5da9cee.mp3",
     "ex": "Non mi sento a mio agio con lui.",
     "no": "“Sentirsi a proprio agio” (feel at ease) — the possessive agrees with the subject: a mio/tuo/suo agio.",
     "t": "F"
@@ -3531,6 +3824,7 @@
     "n": 37,
     "en": "You must have been tired.",
     "it": "Devi essere stato stanco.",
+    "au": "audio/89e47f9d2d91d7ee.mp3",
     "ex": "Sarai stato stanco.",
     "no": "“Dovere essere stato + [participio]” is the standard way to guess about someone’s past state.",
     "t": "P"
@@ -3539,6 +3833,7 @@
     "n": 38,
     "en": "We’re not demanding anything.",
     "it": "Non pretendiamo niente.",
+    "au": "audio/081e1a543aeb0041.mp3",
     "ex": "Non vogliamo niente di più.",
     "no": "“Pretendere” is a false friend — it means “to demand/expect,” not “to pretend” (that’s fingere).",
     "t": "O"
@@ -3547,6 +3842,7 @@
     "n": 39,
     "en": "In that case, you’d be right.",
     "it": "In quel caso avresti ragione.",
+    "au": "audio/0b95ca081d912a98.mp3",
     "ex": "In tal caso avresti ragione.",
     "no": "“In quel caso” + conditional is the standard way to hedge an agreement.",
     "t": "O"
@@ -3555,6 +3851,7 @@
     "n": 40,
     "en": "I don’t want any more of it.",
     "it": "Non ne voglio più.",
+    "au": "audio/05a779146fffb437.mp3",
     "ex": "Non voglio più di così.",
     "no": "Added the accent to your alt phrasing — “cosi” → “così.” Both versions are natural; the first is the more common everyday one.",
     "t": "E"
@@ -3563,6 +3860,7 @@
     "n": 41,
     "en": "Shot to the head.",
     "it": "Tiro in testa.",
+    "au": "audio/553aee67f33b0bea.mp3",
     "ex": "Colpo in testa.",
     "no": "Kept as-is — the best translation depends on context (a sports shot vs. a literal hit), let me know if you meant something more specific.",
     "t": "D"
@@ -3571,6 +3869,7 @@
     "n": 42,
     "en": "In the right way.",
     "it": "Nel modo giusto.",
+    "au": "audio/1feec9a01f9ef97e.mp3",
     "ex": "Nella maniera giusta.",
     "no": "“Nel modo giusto/sbagliato” — common adverbial phrase for describing how something’s done.",
     "t": "O"
@@ -3579,6 +3878,7 @@
     "n": 43,
     "en": "By the way, thanks for the update.",
     "it": "Comunque, grazie per l'aggiornamento.",
+    "au": "audio/30df2f2057101f37.mp3",
     "ex": "Intanto, grazie per l'aggiornamento (meanwhile)",
     "no": "Corrected “into” → “intanto” (meanwhile/in the meantime) — likely autocorrect or a mishearing.",
     "t": "P"
@@ -3587,6 +3887,7 @@
     "n": 44,
     "en": "Only like this, otherwise you can’t come in.",
     "it": "Soltanto così, altrimenti non potete entrare.",
+    "au": "audio/4e2b0a82ca81fb60.mp3",
     "ex": "Solo così, sennò non potete entrare.",
     "no": "Added the accent — “cosi” → “così.”",
     "t": "D"
@@ -3595,6 +3896,7 @@
     "n": 45,
     "en": "By (the end of) this week.",
     "it": "Entro la settimana.",
+    "au": "audio/10a052bc4f4100b2.mp3",
     "ex": "Entro fine settimana.",
     "no": "“Entro” + a time period = “by/within” — entro la settimana, entro domani, entro fine mese.",
     "t": "T"
@@ -3603,6 +3905,7 @@
     "n": 46,
     "en": "I ate some chicken Cameron made.",
     "it": "Ho mangiato del pollo preparato da Cameron.",
+    "au": "audio/817a842bd7126d0b.mp3",
     "ex": "Ho mangiato il pollo che ha fatto Cameron.",
     "no": "“Preparato da” (prepared by) is a touch more formal than the relative-clause alt — both are natural.",
     "t": "E"
@@ -3611,6 +3914,7 @@
     "n": 47,
     "en": "How much do you miss it? / How much longer for you?",
     "it": "Quanto ti manca?",
+    "au": "audio/c1ad17a7f55ab1f9.mp3",
     "ex": "Quanto manca ancora?",
     "no": "“Mancare” does double duty: “ti manca” can mean “you miss it” or “you have X left” — context decides which. Flagging the ambiguity rather than guessing.",
     "t": "F"
@@ -3619,6 +3923,7 @@
     "n": 48,
     "en": "The enthusiasm.",
     "it": "L’entusiasmo.",
+    "au": "audio/f5bbcd25448a3c21.mp3",
     "ex": "Che entusiasmo!",
     "no": "Corrected the article — “la entusiasmo” → “l’entusiasmo.” Entusiasmo is masculine (il/l’), even though it can feel like it should take “la.”",
     "t": "F"
@@ -3627,6 +3932,7 @@
     "n": 49,
     "en": "Without you knowing it.",
     "it": "Senza che tu lo sappia.",
+    "au": "audio/247956fddf31c872.mp3",
     "ex": "Senza che tu te ne accorga.",
     "no": "“Senza che” always triggers the subjunctive — sappia, not sai.",
     "t": "P"
@@ -3635,6 +3941,7 @@
     "n": 50,
     "en": "The same size.",
     "it": "La stessa grandezza.",
+    "au": "audio/0e92db9bccbd4518.mp3",
     "ex": "Le stesse dimensioni.",
     "no": "“Grandezza” covers size/magnitude generally; “dimensioni” is more specific to physical measurements.",
     "t": "D"
@@ -3643,6 +3950,7 @@
     "n": 51,
     "en": "I’m not used to someone doing that.",
     "it": "Non sono abituato al fatto che qualcuno lo faccia.",
+    "au": "audio/501467514a38f365.mp3",
     "ex": "Non sono abituato a queste cose.",
     "no": "Completed the fragment — “abituato che” + subjunctive (faccia) is used when it’s someone else doing the thing, not you.",
     "t": "F"
@@ -3651,6 +3959,7 @@
     "n": 52,
     "en": "How sure are you about it?",
     "it": "Quanto ne sei sicura?",
+    "au": "audio/7f6830f8cab260c7.mp3",
     "ex": "Quanto ne sei convinta?",
     "no": "“Sicura” agrees with a female subject — sicuro if you’re asking a man.",
     "t": "A"
@@ -3659,6 +3968,7 @@
     "n": 53,
     "en": "A doubt just occurred to me.",
     "it": "Mi è venuto un dubbio.",
+    "au": "audio/c5853e2bfe70ee78.mp3",
     "ex": "Mi è venuta un’idea.",
     "no": "Added the accent — “mi e” → “mi è.” “Venire un dubbio/un’idea/una voglia” is the standard construction for something suddenly occurring to you.",
     "t": "O"
@@ -3667,6 +3977,7 @@
     "n": 54,
     "en": "You need to process everything.",
     "it": "Devi processare tutto.",
+    "au": "audio/f74f7138d7624242.mp3",
     "ex": "Devi elaborare/valutare tutto.",
     "no": "“Processare” (to process, e.g. clearing an inbox) is common tech/business Italian borrowed from English — perfectly natural in that context.",
     "t": "D"
@@ -3675,6 +3986,7 @@
     "n": 55,
     "en": "Just for a drink, we can sit down",
     "it": "Giusto per bere qualcosa, possiamo sederci",
+    "au": "audio/d7b4b92e9fd420b5.mp3",
     "ex": "Ci sediamo a bere qualcosa?",
     "no": "Giusto per = just for the sake of. Your original repeated “bere qualcosa” twice, so I trimmed it.",
     "t": "E"
@@ -3683,6 +3995,7 @@
     "n": 56,
     "en": "Whatever you like",
     "it": "Come ti pare",
+    "au": "audio/a044d7fa8880a21c.mp3",
     "ex": "Come vuoi tu",
     "no": "Casual and a bit blunt — fine with friends, can sound dismissive with someone you don’t know.",
     "t": "O"
@@ -3691,6 +4004,7 @@
     "n": 57,
     "en": "I’ll think about it as I go — I’ll wing it",
     "it": "Ci penso strada facendo, farò a braccio",
+    "au": "audio/66a09bdea76322c1.mp3",
     "ex": "Vedo strada facendo, improvviso",
     "no": "Strada facendo = along the way. A braccio = off the cuff, improvised.",
     "t": "O"
@@ -3699,6 +4013,7 @@
     "n": 58,
     "en": "I didn’t do it on purpose",
     "it": "Non l’ho fatto apposta",
+    "au": "audio/b6adc030cd222665.mp3",
     "ex": "Non l’ho fatto di proposito",
     "no": "Apposta is the everyday word; di proposito is a touch more formal.",
     "t": "P"
@@ -3707,6 +4022,7 @@
     "n": 59,
     "en": "Then I wanted to ask",
     "it": "Poi volevo chiedere",
+    "au": "audio/57b3fed2e02c3503.mp3",
     "ex": "Poi volevo chiederti una cosa",
     "no": "Imperfect “volevo” softens the ask — the native way to open a question, not “voglio.”",
     "t": "A"
@@ -3715,6 +4031,7 @@
     "n": 60,
     "en": "I’m loving this",
     "it": "Mi sta piacendo un sacco.",
+    "au": "audio/1768b48958d1ce15.mp3",
     "ex": "Me lo sto godendo",
     "no": "Natives usually say mi sta piacendo or me lo sto godendo; amare is strong for things. “Questo lo” puts the emphasis up front.",
     "t": "F"
@@ -3723,6 +4040,7 @@
     "n": 61,
     "en": "That’s not a short amount of time",
     "it": "Non è poco tempo",
+    "au": "audio/1ca22a573116fe73.mp3",
     "ex": "È un bel po’ di tempo",
     "no": "Non è poco = understatement meaning “quite a lot.” Works alone for any amount.",
     "t": "T"
@@ -3731,6 +4049,7 @@
     "n": 62,
     "en": "If it’s not urgent, I can call you back",
     "it": "Se non è urgente, ti posso richiamare",
+    "au": "audio/056765f0f815cfe6.mp3",
     "ex": "Se non è urgente, ti richiamo dopo",
     "no": "Ri- prefix = back/again: richiamare. Say the full “non è urgente.”",
     "t": "T"
